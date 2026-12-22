@@ -1,4 +1,1355 @@
-<!doctype html>
-<meta charset="utf-8">
-<title>Yakında</title>
-<h1>Merhaba, sitem yolda</h1>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Şükrü Tan — Yazılım Mühendisliği & Full-Stack / AI Portfolyo</title>
+  <meta name="description" content="Şükrü Tan — Muğla Sıtkı Koçman Üniversitesi Yazılım Mühendisliği öğrencisi. Full-stack web geliştirme (React, Node.js, MERN), veritabanı tasarımı (MySQL, PostgreSQL, MongoDB) ve yapay zeka / derin öğrenme portfolyosu." />
+
+  <!-- Google Fonts: Poppins (900 Black / 700 / 500 / 400 geometric grotesk) + Fraunces (300 Light Soft Italic editorial serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,SOFT,WONK,wght@1,9..144,100,1,300&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Shared SVG Filters (Organic Gouache / Hand-Drawn Ink Edge like portresearch.co #prabzuxaucr) -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+    <defs>
+      <filter id="gouache-edge" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <filter id="soft-grain" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" result="grain" />
+        <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.09 0" />
+        <feComposite in2="SourceGraphic" operator="in" />
+        <feBlend in="SourceGraphic" mode="multiply" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- ========================================================================
+       1. FLOATING HEADER & FULL-VIEWPORT BUBBLEGUM MENU OVERLAY (#prhd)
+       ======================================================================== -->
+  <header class="pr-header" id="prhd">
+    <a href="#top" class="brand-chip" aria-label="Şükrü Tan Ana Sayfa">
+      <span>ŞÜKRÜ TAN</span>
+    </a>
+    <button class="menu-btn" id="menuOpenBtn" aria-expanded="false" aria-controls="menuDrawer">
+      <span class="menu-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span>MENÜ</span>
+    </button>
+  </header>
+
+  <nav class="menu-drawer" id="menuDrawer" aria-label="Site Menüsü">
+    <div class="drawer-top">
+      <a href="#top" class="drawer-wordmark drawer-link">Ş.T.A.N.</a>
+      <button class="close-btn" id="menuCloseBtn" aria-label="Menüyü Kapat">KAPAT ×</button>
+    </div>
+
+    <div class="drawer-pills">
+      <a href="#hakkimda" class="drawer-pill serif p-about drawer-link">Hakkımda</a>
+      <a href="#iletisim" class="drawer-pill bold p-contact drawer-link">İLETİŞİM</a>
+
+      <a href="#projeler" class="drawer-pill serif p-projects drawer-link">Projeler</a>
+      <a href="#yetenekler" class="drawer-pill bold p-skills drawer-link">YETENEKLER</a>
+
+      <a href="#deneyim" class="drawer-pill serif p-exp drawer-link">Deneyim</a>
+      <a href="#sss" class="drawer-pill bold p-certs drawer-link">DETAYLAR &amp; SSS</a>
+
+      <a href="Sukru%20Tan%20CV.pdf" target="_blank" rel="noopener" class="drawer-pill bold p-cv">CV İNDİR (PDF) ↓</a>
+    </div>
+
+    <div class="drawer-foot">
+      FULL-STACK &middot; VERİTABANI &middot; YAPAY ZEKA &middot; MAKİNE ÖĞRENMESİ
+    </div>
+  </nav>
+
+  <!-- ========================================================================
+       2. HERO & THEATRICAL CURTAIN STAGE (#prcur)
+       ======================================================================== -->
+  <section class="hero-stage" id="top">
+    <!-- Theatrical Coral Curtains, Scalloped Valance, Spinning 22-Point Pink Sun & Paper Airplane -->
+    <div class="stage-theatre" aria-hidden="true">
+      <!-- Spinning 22-point sun behind curtains -->
+      <svg class="stage-sun" viewBox="0 0 220 220">
+        <g filter="url(#gouache-edge)">
+          <!-- 20 Coral Rays -->
+          <polygon fill="#EC5D4F" points="
+            110,4 121,36 143,10 143,44 172,24 162,57 195,47 176,75 210,77 183,98
+            215,110 183,122 210,143 176,145 195,173 162,163 172,196 143,176 143,210 121,184
+            110,216 99,184 77,210 77,176 48,196 58,163 25,173 44,145 10,143 37,122
+            5,110 37,98 10,77 44,75 25,47 58,57 48,24 77,44 77,10 99,36" />
+          <circle cx="110" cy="110" r="72" fill="#F9A6BB" />
+          <!-- Inner delicate geometric dashed lines matching step_22.png -->
+          <line x1="38" y1="110" x2="182" y2="110" stroke="#FFE1D9" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7" />
+          <line x1="110" y1="38" x2="110" y2="182" stroke="#FFE1D9" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7" />
+          <line x1="59" y1="59" x2="161" y2="161" stroke="#FFE1D9" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7" />
+          <line x1="161" y1="59" x2="59" y2="161" stroke="#FFE1D9" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7" />
+        </g>
+      </svg>
+
+      <!-- Curtains & Scalloped Valance SVG -->
+      <svg viewBox="0 0 740 410" width="100%" height="100%" preserveAspectRatio="xMinYMin meet">
+        <g filter="url(#gouache-edge)">
+          <!-- Left Coral Stage Curtain -->
+          <g class="curtain-left">
+            <path d="M0,40 L118,40 C106,138 92,226 84,296 C80,324 54,342 26,336 C12,333 4,338 0,335 Z" fill="#FF6B5B" />
+            <path d="M18,52 C14,150 10,235 6,326" stroke="#D94136" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.55" />
+            <path d="M54,52 C46,148 38,236 30,326" stroke="#D94136" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.6" />
+            <path d="M86,52 C78,150 68,232 58,322" stroke="#FFA094" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.55" />
+            <!-- Left Cream Inner Swag -->
+            <path d="M0,58 L118,58 C98,118 58,166 0,192 Z" fill="#F9C7BE" />
+            <path d="M8,96 C46,88 76,74 98,58" stroke="#E59A8E" stroke-width="4" fill="none" opacity="0.6" />
+            <path d="M4,144 C48,128 78,104 104,72" stroke="#E59A8E" stroke-width="4" fill="none" opacity="0.6" />
+          </g>
+
+          <!-- Right Main Coral Draped Curtain -->
+          <g class="curtain-right">
+            <path d="M270,40 L570,40 C584,126 626,184 686,204 L686,338 C660,332 638,342 612,336 C586,330 560,342 530,335 C498,328 470,342 440,334 C410,328 382,342 354,335 C332,330 306,322 302,292 C294,218 282,130 270,40 Z" fill="#FF6B5B" />
+            <!-- Painterly Curtain Folds -->
+            <path d="M326,56 C336,150 356,244 378,328" stroke="#D94136" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.58" />
+            <path d="M346,60 C360,152 380,240 404,326" stroke="#FFA396" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.55" />
+            <path d="M428,56 C444,148 470,240 500,328" stroke="#D94136" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.62" />
+            <path d="M504,54 C526,144 560,236 598,330" stroke="#D94136" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.65" />
+            <path d="M548,66 C576,150 618,236 662,326" stroke="#FFA396" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.5" />
+            <!-- Right Cream Inner Corner Fold -->
+            <path d="M256,56 L326,56 L326,178 C294,152 270,114 256,56 Z" fill="#F9C7BE" />
+            <path d="M268,86 C286,108 304,124 324,136" stroke="#E59A8E" stroke-width="4" fill="none" opacity="0.6" />
+          </g>
+
+          <!-- Top Scalloped Blush Valance -->
+          <g class="curtain-valance">
+            <path d="M0,0 L578,0 L578,76 C552,102 510,102 482,74 C454,102 408,102 378,74 C346,102 302,102 272,74 C242,102 196,102 166,74 C134,102 86,102 54,74 C34,94 14,96 0,86 Z" fill="#FAD0C8" />
+            <path d="M0,74 C18,86 36,82 54,66 C86,94 134,94 166,66 C196,94 242,94 272,66 C302,94 346,94 378,66 C408,94 454,94 482,66 C510,94 552,94 578,68" stroke="#E7A59B" stroke-width="3.5" fill="none" />
+          </g>
+
+          <!-- Cream Paper Airplane Gliding Past Curtain -->
+          <g transform="translate(216, 86) rotate(-14)">
+            <polygon points="0,24 56,0 32,38 22,26" fill="#FFFAF7" stroke="#221409" stroke-width="1.6" stroke-linejoin="round" />
+            <polygon points="22,26 56,0 27,36" fill="#E6D5C8" />
+          </g>
+        </g>
+
+        <!-- Playful Squiggles & Twinkling Stars (matching step_4.png) -->
+        <path d="M28,266 Q33,256 38,266 T48,266 T58,266 T68,266" stroke="#A6FF80" stroke-width="2.6" fill="none" stroke-linecap="round" />
+        <path d="M44,394 Q48,386 52,394 T60,394 T68,394" stroke="#A6FF80" stroke-width="2.2" fill="none" stroke-linecap="round" />
+        <path d="M226,376 Q231,365 236,376 T246,376 T256,376 T266,376" stroke="#EC5D4F" stroke-width="2.6" fill="none" stroke-linecap="round" />
+
+        <path class="twinkle-star" d="M134,368 C135,374 137,376 143,377 C137,378 135,380 134,386 C133,380 131,378 125,377 C131,376 133,374 134,368Z" fill="#FFE1D9" />
+        <path class="twinkle-star d2" d="M304,284 C305,290 307,292 313,293 C307,294 305,296 304,302 C303,296 301,294 295,293 C301,292 303,290 304,284Z" fill="#FDADCA" />
+        <path class="twinkle-star d3" d="M168,54 C169,58 170,60 175,61 C170,62 169,63 168,68 C167,63 166,62 161,61 C166,60 167,58 168,54Z" fill="#A6FF80" />
+      </svg>
+    </div>
+
+    <!-- Three Sweeping Animated Dotted Routes Across Espresso Stage -->
+    <svg class="hero-routes" viewBox="0 0 1440 940" preserveAspectRatio="none" aria-hidden="true">
+      <path class="route-dots r-cream" d="M-40,560 C340,535 760,620 1480,635" />
+      <path class="route-dots r-lime"  d="M-40,785 C420,830 920,750 1480,765" />
+      <path class="route-dots r-pink"  d="M-40,895 C460,865 960,915 1480,895" />
+    </svg>
+
+    <!-- Main Hero Stage Grid -->
+    <div class="hero-inner">
+      <div class="hero-copy-col">
+        <div class="hero-eyebrow">
+          <span class="dot" aria-hidden="true"></span>
+          <span>ŞÜKRÜ TAN &middot; YAZILIM MÜHENDİSLİĞİ ÖĞRENCİSİ</span>
+        </div>
+
+        <h1 class="hero-title">
+          FİKİRLERİ GERÇEK HAYATTA ÇALIŞAN <span class="accent-coral">FULL-STACK</span> VE YAPAY ZEKA UYGULAMALARINA
+          <span class="serif-italic">dönüştürüyorum</span>
+        </h1>
+
+        <p class="hero-sub">
+          Muğla Sıtkı Koçman Üniversitesi Yazılım Mühendisliği öğrencisiyim. Python, SQL, JavaScript ve React ile gerçek hayatta kullanılan uygulamalar geliştirip yayına alıyor; Claude ve GPT destekli iş akışlarıyla karmaşık problemleri hızla çözüyorum.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#iletisim" class="btn-pill btn-coral">İLETİŞİME GEÇ &rarr;</a>
+          <a href="Sukru%20Tan%20CV.pdf" target="_blank" rel="noopener" class="btn-pill btn-ghost-cream">CV PDF &darr;</a>
+          <a href="https://github.com/sukrutan1" target="_blank" rel="noopener" class="btn-pill btn-ghost-cream">GITHUB &#8599;</a>
+          <a href="https://www.linkedin.com/in/sukru-tan" target="_blank" rel="noopener" class="btn-pill btn-ghost-cream">LINKEDIN &#8599;</a>
+        </div>
+      </div>
+
+      <!-- Foreground Mascot "Carry" Developer Desk Gouache Illustration -->
+      <div class="hero-mascot-stage">
+        <svg class="hero-desk-svg" viewBox="0 0 520 430" role="img" aria-label="Kravatlı geliştirici güvercin maskotu laptop ve kod raporu başında">
+          <g filter="url(#gouache-edge)">
+            <!-- Subtle Glow Behind Mascot -->
+            <ellipse cx="270" cy="250" rx="190" ry="135" fill="#FDADCA" opacity="0.08" />
+
+            <!-- Flying Code / Sparkle Badges -->
+            <g transform="translate(70, 96) rotate(-10)">
+              <rect width="84" height="34" rx="17" fill="#A6FF80" />
+              <text x="42" y="22" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="13" fill="#03492F">&lt;REACT /&gt;</text>
+            </g>
+            <g transform="translate(366, 78) rotate(9)">
+              <rect width="92" height="34" rx="17" fill="#FDADCA" />
+              <text x="46" y="22" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="13" fill="#221409">PYTHON &bull; AI</text>
+            </g>
+
+            <!-- Dapper Carrier Pigeon ("Carry") in Black Necktie -->
+            <!-- Tail & Left Wing -->
+            <path d="M130,286 L74,316 L112,324 L158,306 Z" fill="#3B5B6D" />
+            <!-- Body -->
+            <path d="M160,295 C154,228 192,166 236,162 C272,158 294,196 306,244 C316,284 294,322 240,324 C190,326 164,316 160,295 Z" fill="#8FB0C2" />
+            <!-- Wing Stripes -->
+            <path d="M166,262 C188,236 220,236 236,272 C214,296 178,296 166,262 Z" fill="#587E93" />
+            <path d="M182,248 L174,290" stroke="#181818" stroke-width="11" stroke-linecap="round" />
+            <path d="M206,246 L200,292" stroke="#181818" stroke-width="11" stroke-linecap="round" />
+            <!-- Head & Neck -->
+            <circle cx="244" cy="158" r="36" fill="#587E93" />
+            <!-- Beak -->
+            <polygon points="277,154 296,161 277,168" fill="#181818" />
+            <!-- Signature Coral Red Eye Patch & Blinking Eye -->
+            <circle cx="252" cy="154" r="15" fill="#EC5D4F" />
+            <circle cx="255" cy="154" r="5" fill="#181818" />
+            <circle cx="257" cy="152" r="1.8" fill="#FFFAF7" />
+            <!-- Signature Black Necktie -->
+            <polygon points="252,196 262,196 259,207 266,242 257,255 248,242 255,207" fill="#141414" />
+            <!-- Little Coral Legs -->
+            <line x1="226" y1="320" x2="226" y2="344" stroke="#EC5D4F" stroke-width="4.5" stroke-linecap="round" />
+            <line x1="248" y1="320" x2="248" y2="344" stroke="#EC5D4F" stroke-width="4.5" stroke-linecap="round" />
+
+            <!-- Laptop on Desk -->
+            <g transform="translate(282, 232)">
+              <rect x="14" y="0" width="136" height="92" rx="10" fill="#FFE1D9" stroke="#221409" stroke-width="4" />
+              <rect x="24" y="10" width="116" height="72" rx="6" fill="#221409" />
+              <!-- Code Bars on Screen -->
+              <rect x="36" y="22" width="52" height="6" rx="3" fill="#A6FF80" />
+              <rect x="36" y="36" width="84" height="6" rx="3" fill="#FDADCA" />
+              <rect x="48" y="50" width="66" height="6" rx="3" fill="#EC5D4F" />
+              <rect x="36" y="64" width="42" height="6" rx="3" fill="#FFE1D9" />
+              <!-- Laptop Base -->
+              <path d="M0,92 L162,92 L150,106 L12,106 Z" fill="#FDADCA" stroke="#221409" stroke-width="3.5" />
+            </g>
+
+            <!-- Rolled Blueprint Report with Red Ribbon -->
+            <g transform="translate(88, 316) rotate(-4)">
+              <rect x="0" y="0" width="142" height="28" rx="14" fill="#FFFAF7" stroke="#221409" stroke-width="3" />
+              <rect x="58" y="-2" width="18" height="32" rx="4" fill="#EC5D4F" />
+              <path d="M62,28 L52,48 L65,42 L74,50 L72,28" fill="#EC5D4F" />
+            </g>
+
+            <!-- Warm Wooden Desk Ledge -->
+            <rect x="46" y="338" width="430" height="22" rx="11" fill="#8C4A27" stroke="#221409" stroke-width="3.5" />
+            <rect x="74" y="360" width="374" height="34" rx="8" fill="#633218" stroke="#221409" stroke-width="3.5" />
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-bottom-bar">
+      <a href="#hakkimda" class="scroll-pill">KAYDIR &darr;</a>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. TECH STACK DOUBLE OPPOSING MARQUEE (.pr-logos)
+       ======================================================================== -->
+  <section class="pr-logos" aria-label="Teknoloji Yığını">
+    <!-- Row 1: Solid Espresso Ink -->
+    <div class="marquee-row row-left">
+      <div class="marquee-group">
+        <span class="marquee-item">Python</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">React</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">JavaScript</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">Node.js</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">MySQL</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">TensorFlow / Keras</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">MongoDB</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">PostgreSQL</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+      </div>
+      <!-- Duplicate for seamless loop -->
+      <div class="marquee-group" aria-hidden="true">
+        <span class="marquee-item">Python</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">React</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">JavaScript</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">Node.js</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">MySQL</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">TensorFlow / Keras</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">MongoDB</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+        <span class="marquee-item">PostgreSQL</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#221409"/></svg>
+      </div>
+    </div>
+
+    <!-- Row 2: Outlined Espresso Stroke + Bubblegum Pink Stars -->
+    <div class="marquee-row row-right">
+      <div class="marquee-group">
+        <span class="marquee-item">Express</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Claude &amp; GPT</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Java</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">React Native</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">REST API</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Linux &amp; Git</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Jupyter</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Vercel</span>
+        <svg class="pr-star" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+      </div>
+      <!-- Duplicate for seamless loop -->
+      <div class="marquee-group" aria-hidden="true">
+        <span class="marquee-item">Express</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Claude &amp; GPT</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Java</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">React Native</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">REST API</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Linux &amp; Git</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Jupyter</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+        <span class="marquee-item">Vercel</span>
+        <svg class="pr-star" viewBox="0 0 38 38"><path d="M19 0C21 13 25 17 38 19C25 21 21 25 19 38C17 25 13 21 0 19C13 17 17 13 19 0Z" fill="#FDADCA"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. HORIZONTAL SCROLL STORY — HAKKIMDA & 8 SKILL CHANNELS (#hakkimda)
+       ======================================================================== -->
+  <section class="hstory-wrap" id="hakkimda">
+    <div class="hstory-sticky">
+      <div class="hstory-track" id="hstoryTrack">
+
+        <!-- SLIDE 1: Interactive Decision Gate (exact match to step_53_shot_2_scroll_1400.png) -->
+        <div class="hslide hslide-gate">
+          <h2 class="gate-title">
+            ÇÖZDÜĞÜNÜZ PROBLEME DAİR <span class="hl-cream">ÖLÇEKLENEBİLİR BİR MİMARİ</span> VE TEMİZ KOD ARIYOR MUSUNUZ?
+          </h2>
+
+          <div class="gate-branches">
+            <!-- Branching Dashed Coral Paths -->
+            <svg class="gate-svg-connector" viewBox="0 0 860 118" fill="none" aria-hidden="true">
+              <g filter="url(#gouache-edge)">
+                <circle cx="430" cy="12" r="5.5" fill="#EC5D4F" />
+                <circle cx="430" cy="48" r="7.5" fill="#EC5D4F" />
+                <line x1="430" y1="14" x2="430" y2="48" stroke="#EC5D4F" stroke-width="3" stroke-dasharray="6 6" />
+                <!-- Left NO Path ending in X -->
+                <path d="M428,54 C420,94 374,96 90,96" stroke="#EC5D4F" stroke-width="3" stroke-dasharray="9 8" stroke-linecap="round" />
+                <path d="M72,88 L88,104 M88,88 L72,104" stroke="#EC5D4F" stroke-width="3" stroke-linecap="round" />
+                <!-- Right YES Path continuing off-screen -->
+                <path d="M432,54 C442,94 490,96 710,96 C776,96 812,114 858,114" stroke="#EC5D4F" stroke-width="3" stroke-dasharray="9 8" stroke-linecap="round" />
+                <path d="M604,88 L616,96 L604,104" stroke="#EC5D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+            </svg>
+
+            <button type="button" class="gate-choice" id="gateNoBtn">
+              <span class="choice-word">HAYIR</span>
+              <span class="choice-note">Üzgünüm, yol burada bitiyor</span>
+            </button>
+
+            <!-- Blinking Mascot Pigeon Button -->
+            <button type="button" class="gate-pigeon-btn" id="gateMascotBtn" aria-label="Maskot Güvercin">
+              <svg viewBox="0 0 130 130">
+                <g filter="url(#gouache-edge)">
+                  <!-- Crest feathers -->
+                  <ellipse cx="48" cy="28" rx="5" ry="11" transform="rotate(-24 48 28)" fill="#587E93" />
+                  <ellipse cx="57" cy="25" rx="5" ry="11" transform="rotate(-8 57 25)" fill="#587E93" />
+                  <ellipse cx="66" cy="27" rx="4.5" ry="9" transform="rotate(8 66 27)" fill="#587E93" />
+                  <!-- Round Pigeon Body/Head -->
+                  <circle cx="68" cy="66" r="36" fill="#587E93" />
+                  <path d="M36,78 C46,98 86,102 98,82 C92,102 48,106 36,78 Z" fill="#9BB9C9" />
+                  <!-- Beak -->
+                  <polygon points="33,68 22,74 35,77" fill="#141414" />
+                  <!-- Big Coral Eye Patch -->
+                  <circle cx="69" cy="62" r="24" fill="#FF3D3F" />
+                  <circle cx="67" cy="63" r="6" fill="#141414" />
+                  <!-- Blinking Slate Eyelid -->
+                  <circle class="pigeon-eyelid" cx="69" cy="62" r="24" fill="#50788A" />
+                  <!-- Tiny Black Tie & Coral Feet -->
+                  <polygon points="65,98 72,98 74,114 68.5,121 63,114" fill="#141414" />
+                  <path d="M53,100 L53,115 M53,115 L46,118 M53,115 L57,119" stroke="#FF3D3F" stroke-width="2.6" stroke-linecap="round" />
+                  <path d="M84,100 L84,115 M84,115 L91,118 M84,115 L80,119" stroke="#FF3D3F" stroke-width="2.6" stroke-linecap="round" />
+                </g>
+              </svg>
+            </button>
+
+            <button type="button" class="gate-choice" id="gateYesBtn">
+              <span class="choice-word">EVET</span>
+              <span class="choice-note">Kaydırmaya devam et &rarr;</span>
+            </button>
+          </div>
+
+          <div class="gate-toast" id="gateToast" role="status" aria-live="polite"></div>
+        </div>
+
+        <!-- SLIDE 2: Terracotta Hakkımda Bio Narrative (matching step_53_shot_3_scroll_2800.png) -->
+        <div class="hslide hslide-bio">
+          <div class="bio-grid">
+            <div class="bio-intro-badge">
+              <span class="bio-greeting">Ben Şükrü.</span>
+              <span class="bio-role-tag">YAZILIM MÜHENDİSLİĞİ &bull; MSKÜ</span>
+              <div class="bio-text-card">
+                Muğla Sıtkı Koçman Üniversitesi Yazılım Mühendisliği öğrencisiyim (2023 – 2028). Motivasyonu yüksek, detaylara önem veren ve uzaktan bağımsız çalışmaya alışkın bir geliştirici olarak fikirleri uçtan uca çalışan dijital ürünlere dönüştürüyorum.
+              </div>
+            </div>
+
+            <div>
+              <h2 class="bio-headline">
+                FULL-STACK GELİŞTİRME, <span class="hl-pink">VERİTABANI TASARIMI</span> VE YAPAY ZEKA PROJELERİNDE UYGULAMALI DENEYİMLE ÜRETİYORUM.
+              </h2>
+              <svg class="bio-route-line" viewBox="0 0 680 44" fill="none" aria-hidden="true">
+                <path filter="url(#gouache-edge)" d="M4,22 C180,10 380,36 676,18" stroke="#FDADCA" stroke-width="3.5" stroke-dasharray="10 9" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 3: Forest Green AI Workflow & 8-Row Interactive .chl Skills Card -->
+        <div class="hslide hslide-skills">
+          <div class="skills-slide-grid">
+            <div class="skills-lead">
+              <h2>
+                VERİMLİLİĞİ ARTIRMAK VE KARMAŞIK PROBLEMLERİ ÇÖZMEK İÇİN LLM ARAÇLARINI
+                <span class="serif-italic">etkin</span> KULLANIYORUM
+              </h2>
+              <p>
+                Python, SQL, JavaScript ve React ile gerçek hayatta kullanılan uygulamalar geliştirip yayına alırken Claude ve GPT tabanlı yapay zeka iş akışlarını yazılım mühendisliği disipliniyle birleştiriyorum.
+              </p>
+              <div class="hstory-progress-pill">
+                <span>8 YETENEK KATEGORİSİ &middot; SATIRLARA DOKUNUN</span>
+              </div>
+            </div>
+
+            <!-- Exact portresearch.co .chl 8-Row Bubblegum Pink Card with Lime Wobble Hover -->
+            <div class="chl-card" role="list" aria-label="CV Yetenek Kategorileri">
+              <div class="chl-row" role="listitem">
+                <span class="chl-cat">PROGRAMLAMA DİLLERİ</span>
+                <span class="chl-val">Python, SQL (MySQL), JavaScript, Java</span>
+              </div>
+              <div class="chl-row" role="listitem">
+                <span class="chl-cat">FRONTEND</span>
+                <span class="chl-val">React, React Native (temel)</span>
+              </div>
+              <div class="chl-row" role="listitem">
+                <span class="chl-cat">BACKEND</span>
+                <span class="chl-val">Node.js, Express, REST API</span>
+              </div>
+              <div class="chl-row" role="listitem">
+                <span class="chl-cat">VERİTABANLARI</span>
+                <span class="chl-val">MySQL, PostgreSQL, MongoDB</span>
+              </div>
+              <div class="chl-row" role="listitem">
+                <span class="chl-cat">YAPAY ZEKA / ML</span>
+                <span class="chl-val">Makine Öğrenmesi, Derin Öğrenme (CNN), Veri Üretimi</span>
+              </div>
+              <div class="chl-row" role="listitem">
+                <span class="chl-cat">YAPAY ZEKA KULLANIMI</span>
+                <span class="chl-val">Claude &amp; GPT ile Kod Geliştirme ve Problem Çözme</span>
+              </div>
+              <div class="chl-row" role="listitem">
+                <span class="chl-cat">ARAÇLAR &amp; DEVOPS</span>
+                <span class="chl-val">Linux, Git, Jupyter Notebook, Vercel, REST API</span>
+              </div>
+              <div class="chl-row" role="listitem">
+                <span class="chl-cat">KİŞİSEL BECERİLER</span>
+                <span class="chl-val">Analitik Düşünme, TR/EN İletişim, Uzaktan Ekip</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. TECHNICAL REPORT & ANIMATED 5-COLUMN VERTICAL BAR CHART (#yetenekler)
+       ======================================================================== -->
+  <section class="bars-section" id="yetenekler">
+    <div class="container">
+      <!-- Top Mascot on Report Stamped "CLEAN CODE" (matching step_53.png) -->
+      <div class="survey-top reveal">
+        <svg class="survey-report-art" viewBox="0 0 540 350" role="img" aria-label="Teknik rapor üzerinde duran kravatlı güvercin illüstrasyonu">
+          <g filter="url(#gouache-edge)">
+            <!-- Curled Paper Report Sheet -->
+            <path d="M88,28 L428,26 L456,288 L56,290 Z" fill="#FFFAF7" />
+            <path d="M30,262 C52,292 84,300 478,298 C502,294 514,274 518,256 C496,274 474,282 454,284 L62,284 C46,280 36,272 30,262 Z" fill="#B8C9D4" />
+
+            <!-- Chart Box on Report -->
+            <line x1="146" y1="46" x2="364" y2="46" stroke="#221409" stroke-width="3.2" stroke-linecap="round" />
+            <polyline points="118,68 124,162 392,160" fill="none" stroke="#221409" stroke-width="3.2" stroke-linecap="round" />
+            <line x1="116" y1="66" x2="404" y2="66" stroke="#221409" stroke-width="2.6" stroke-linecap="round" />
+            <!-- Red Upward Trend Line -->
+            <polyline points="136,150 206,102 252,136 322,86 340,104 368,78" fill="none" stroke="#EC5D4F" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+            <polyline points="354,76 370,76 368,92" fill="none" stroke="#EC5D4F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+
+            <!-- Report Text Lines -->
+            <line x1="114" y1="184" x2="402" y2="184" stroke="#221409" stroke-width="2.6" stroke-linecap="round" />
+            <line x1="110" y1="202" x2="406" y2="202" stroke="#221409" stroke-width="2.6" stroke-linecap="round" />
+            <line x1="106" y1="220" x2="410" y2="220" stroke="#221409" stroke-width="2.6" stroke-linecap="round" />
+            <line x1="102" y1="238" x2="414" y2="238" stroke="#221409" stroke-width="2.6" stroke-linecap="round" />
+            <line x1="98"  y1="256" x2="418" y2="256" stroke="#221409" stroke-width="2.6" stroke-linecap="round" />
+
+            <!-- Red Rubber Stamp "CLEAN CODE" -->
+            <g transform="translate(332, 214) rotate(-26)">
+              <ellipse cx="0" cy="0" rx="36" ry="26" fill="none" stroke="#EC5D4F" stroke-width="3" />
+              <text x="0" y="-3" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="11" fill="#EC5D4F">CLEAN</text>
+              <text x="0" y="10" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="11" fill="#EC5D4F">CODE</text>
+            </g>
+            <!-- Stamp Handle on Paper -->
+            <ellipse cx="332" cy="270" rx="14" ry="20" fill="#FF5956" transform="rotate(10 332 270)" />
+            <rect x="338" y="264" width="22" height="14" rx="5" fill="#FF8380" transform="rotate(12 338 264)" />
+
+            <!-- Carry the Pigeon Standing Proudly on the Report -->
+            <path d="M126,258 L82,276 L146,268 Z" fill="#181818" />
+            <path d="M132,248 C158,196 198,176 238,184 C264,190 278,220 272,252 C264,278 194,282 132,248 Z" fill="#9BB9C9" />
+            <path d="M142,246 C164,208 200,198 222,232 C202,262 162,262 142,246 Z" fill="#587E93" />
+            <path d="M168,218 L160,256" stroke="#141414" stroke-width="11" stroke-linecap="round" />
+            <path d="M194,212 L188,260" stroke="#141414" stroke-width="12" stroke-linecap="round" />
+            <!-- Neck & Head -->
+            <path d="M206,190 C206,150 220,132 236,132 C252,132 260,152 266,196 Z" fill="#587E93" />
+            <polygon points="257,148 270,153 257,158" fill="#141414" />
+            <circle cx="242" cy="150" r="12" fill="#FF3D3F" />
+            <circle cx="246" cy="150" r="3.8" fill="#141414" />
+            <!-- Black Tie -->
+            <polygon points="246,194 254,194 258,232 250,244 242,232" fill="#141414" />
+            <!-- Feet -->
+            <line x1="214" y1="274" x2="214" y2="290" stroke="#FF3D3F" stroke-width="3.8" stroke-linecap="round" />
+            <line x1="228" y1="274" x2="228" y2="290" stroke="#FF3D3F" stroke-width="3.8" stroke-linecap="round" />
+          </g>
+        </svg>
+
+        <div class="survey-callout">
+          <p class="eyebrow-pink">UYGULAMALI DENEYİM ODAĞIM</p>
+          <p class="big-stat">8 TEKNİK<br />KATEGORİ</p>
+        </div>
+      </div>
+
+      <!-- Marching Dashed Coral Connector -->
+      <svg class="survey-connector" viewBox="0 0 1360 84" fill="none" aria-hidden="true">
+        <path d="M0,26 C420,-6 860,24 1360,78" stroke="#EC5D4F" stroke-width="2.4" stroke-dasharray="10 10" />
+      </svg>
+
+      <!-- Chart Header -->
+      <div class="bars-header reveal">
+        <h2>
+          GERÇEK DÜNYA UYGULAMALARINDA EN YOĞUN KULLANDIĞIM MÜHENDİSLİK VE TEKNOLOJİ ODAKLARI
+        </h2>
+        <p class="serif-sub serif-italic">
+          Hangi alanlarda uçtan uca geliştirme ve optimizasyon yapıyorum?
+        </p>
+      </div>
+
+      <!-- 5-Column Vertical Animated Bar Chart (matching step_62.png) -->
+      <div class="bars-grid" id="skillsBarsGrid">
+        <div class="bar-col">
+          <div class="bar-label">LLM DESTEKLİ GELİŞTİRME (CLAUDE &amp; GPT)</div>
+          <div class="bar-track-area">
+            <span class="bar-pct" data-target="95">0%</span>
+            <div class="bar-fill" style="--bar-h: 326px;"></div>
+          </div>
+        </div>
+
+        <div class="bar-col">
+          <div class="bar-label">FULL-STACK WEB (REACT &amp; NODE.JS)</div>
+          <div class="bar-track-area">
+            <span class="bar-pct" data-target="92">0%</span>
+            <div class="bar-fill" style="--bar-h: 308px;"></div>
+          </div>
+        </div>
+
+        <div class="bar-col">
+          <div class="bar-label">PYTHON &amp; SAYISAL VERİ ANALİZİ</div>
+          <div class="bar-track-area">
+            <span class="bar-pct" data-target="90">0%</span>
+            <div class="bar-fill" style="--bar-h: 294px;"></div>
+          </div>
+        </div>
+
+        <div class="bar-col">
+          <div class="bar-label">SQL &amp; VERİTABANI TASARIMI</div>
+          <div class="bar-track-area">
+            <span class="bar-pct" data-target="88">0%</span>
+            <div class="bar-fill" style="--bar-h: 276px;"></div>
+          </div>
+        </div>
+
+        <div class="bar-col">
+          <div class="bar-label">DERİN ÖĞRENME &amp; MAKİNE ÖĞRENMESİ</div>
+          <div class="bar-track-area">
+            <span class="bar-pct" data-target="82">0%</span>
+            <div class="bar-fill" style="--bar-h: 238px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="bars-caption">
+        CV'deki 8 yetenek başlığı, 4 uygulamalı proje, TNC GROUP AI stajı ve aktif freelance projeler baz alınmıştır.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. 5-BAND MULTI-COLOR VALUE NARRATIVE (#yaklasim / #prbp)
+       ======================================================================== -->
+  <section class="value-bands" id="yaklasim">
+    <!-- Band 1: Deep Espresso + Rotating Circular Serif Ring -->
+    <div class="vband vband-1">
+      <h2 class="vband-title reveal">VERİYİ NORMALİZE BİR ŞEMAYLA TEMELLENDİRİP,</h2>
+      <div class="ring-badge-wrap" aria-hidden="true">
+        <svg class="ring-spin-svg" viewBox="0 0 260 260">
+          <defs>
+            <path id="ringTextPath" d="M130,130 m-98,0 a98,98 0 1,1 196,0 a98,98 0 1,1 -196,0" />
+          </defs>
+          <text fill="#FFE1D9" font-family="Fraunces, Georgia, serif" font-style="italic" font-weight="300" font-size="20.5" letter-spacing="2.1">
+            <textPath href="#ringTextPath">
+              temiz mimari &bull; python &bull; react &bull; sql &bull; yapay zeka &bull;
+            </textPath>
+          </text>
+        </svg>
+        <span class="ring-center-icon">{ }</span>
+      </div>
+    </div>
+
+    <!-- Band 2: Coral Red + Suitcase Covered in Tech Stickers + Wavy Letters -->
+    <div class="vband vband-2">
+      <h2 class="vband-title reveal">MODERN WEB'E TAŞIYORUM</h2>
+
+      <div class="suitcase-stage reveal">
+        <svg viewBox="0 0 760 320" role="img" aria-label="Teknoloji çıkartmalarıyla kaplı geliştirici çantası">
+          <g filter="url(#gouache-edge)">
+            <!-- Suitcase Handle -->
+            <path d="M310,64 L310,32 C310,20 320,14 334,14 L426,14 C440,14 450,20 450,32 L450,64" fill="none" stroke="#221409" stroke-width="14" stroke-linecap="round" />
+            <!-- Suitcase Body -->
+            <rect x="130" y="60" width="500" height="236" rx="34" fill="#FFE1D9" stroke="#221409" stroke-width="6" />
+            <!-- Straps -->
+            <rect x="218" y="60" width="26" height="236" fill="#221409" opacity="0.88" />
+            <rect x="516" y="60" width="26" height="236" fill="#221409" opacity="0.88" />
+            <rect x="210" y="156" width="42" height="32" rx="6" fill="#FDADCA" stroke="#221409" stroke-width="3.5" />
+            <rect x="508" y="156" width="42" height="32" rx="6" fill="#FDADCA" stroke="#221409" stroke-width="3.5" />
+
+            <!-- Colorful Tech Stickers -->
+            <g transform="translate(274, 96) rotate(-8)">
+              <rect width="108" height="42" rx="21" fill="#A6FF80" stroke="#221409" stroke-width="3" />
+              <text x="54" y="27" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="16" fill="#03492F">REACT.JS</text>
+            </g>
+            <g transform="translate(396, 112) rotate(7)">
+              <rect width="104" height="42" rx="10" fill="#03492F" stroke="#221409" stroke-width="3" />
+              <text x="52" y="27" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="15" fill="#A6FF80">NODE.JS</text>
+            </g>
+            <g transform="translate(268, 178) rotate(5)">
+              <rect width="112" height="44" rx="22" fill="#FDADCA" stroke="#221409" stroke-width="3" />
+              <text x="56" y="28" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="16" fill="#221409">MYSQL</text>
+            </g>
+            <g transform="translate(392, 188) rotate(-6)">
+              <rect width="114" height="42" rx="21" fill="#EC5D4F" stroke="#221409" stroke-width="3" />
+              <text x="57" y="27" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="15" fill="#FFFAF7">VERCEL &#9733;</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="wavy-word" aria-label="yayına hazır">
+        <span style="--i:0">y</span><span style="--i:1">a</span><span style="--i:2">y</span><span style="--i:3">ı</span><span style="--i:4">n</span><span style="--i:5">a</span>
+        <span style="--i:6">&nbsp;</span>
+        <span style="--i:7">h</span><span style="--i:8">a</span><span style="--i:9">z</span><span style="--i:10">ı</span><span style="--i:11">r</span>
+      </div>
+    </div>
+
+    <!-- Band 3: Electric Lime -->
+    <div class="vband vband-3">
+      <h2 class="vband-title reveal">YAPAY ZEKA İLE GÜÇLENDİRİYORUM</h2>
+      <div class="sub-pill reveal">CNN DERİN ÖĞRENME &middot; TENSORFLOW / KERAS &middot; CLAUDE &amp; GPT</div>
+    </div>
+
+    <!-- Band 4: Forest Green + Parallax Editorial Photo -->
+    <div class="vband vband-4">
+      <div class="parallax-bg" data-parallax="0.18" style="background-image: url('assets/parallax_travel.jpg');"></div>
+      <div class="parallax-scrim"></div>
+      <h2 class="vband-title reveal">ÜRÜNÜNÜZ DAHA HIZLI YOL ALIYOR</h2>
+    </div>
+
+    <!-- Band 5: Bubblegum Pink + Thought Cloud + Anchor -->
+    <div class="vband vband-5">
+      <h2 class="vband-title reveal">
+        VE KULLANICILAR GERÇEK HAYATTA ÇALIŞAN AKICI BİR DENEYİMLE BULUŞUYOR
+      </h2>
+
+      <div class="thought-cloud reveal">
+        <span>&ldquo;Uzaktan ve bağımsız çalışmaya hazır&rdquo;</span>
+      </div>
+
+      <a href="#projeler" class="see-proof-link">
+        <span>projeleri incele</span>
+        <span class="bounce-arrow" aria-hidden="true">&darr;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. PROJELER — STICKY STACKING 5-CARD RAINBOW DECK (#projeler / #prpf)
+       ======================================================================== -->
+  <section class="proof-section" id="projeler">
+    <div class="container">
+      <div class="proof-header reveal">
+        <h2 class="proof-giant-title">PROJELER</h2>
+        <p class="proof-sub serif-italic">gerçek verilerle geliştirip yayına aldığım uygulamalar</p>
+      </div>
+
+      <div class="proof-deck">
+        <!-- Card 01 / 05 — Bubblegum Pink -->
+        <article class="proof-card c-pink" style="--idx: 0;">
+          <div class="pcard-left">
+            <span class="pcard-index">01 / 05</span>
+            <h3 class="pcard-quote">
+              &ldquo;CRUD İŞLEMLERİ, <span class="hl">REST API VE REACT ARAYÜZÜ</span> OLAN FULL-STACK E-TİCARET UYGULAMASI.&rdquo;
+            </h3>
+            <div class="pcard-tags">
+              <span class="pcard-tag">MongoDB</span>
+              <span class="pcard-tag">Express</span>
+              <span class="pcard-tag">React</span>
+              <span class="pcard-tag">Node.js</span>
+            </div>
+          </div>
+          <div class="pcard-right">
+            <div class="pcard-desc">
+              <p>Ürün yönetimi, dinamik listeleme, ekleme, güncelleme ve silme (CRUD) operasyonlarını uçtan uca karşılayan modern bir MERN stack ürün mağazası geliştirdim.</p>
+              <p>Node.js ve Express üzerinde yapılandırılan RESTful API katmanını MongoDB veritabanı ve duyarlı React bileşen mimarisiyle entegre ettim.</p>
+            </div>
+            <div class="pcard-meta">
+              <div class="pcard-title">MERN ÜRÜN MAĞAZASI</div>
+              <div class="pcard-role">Full-Stack Web Geliştirme &middot; MongoDB, Express, React, Node.js</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 02 / 05 — Deep Espresso -->
+        <article class="proof-card c-espresso" style="--idx: 1;">
+          <div class="pcard-left">
+            <span class="pcard-index">02 / 05</span>
+            <h3 class="pcard-quote">
+              &ldquo;GÖRÜNTÜ TABANLI <span class="hl">DUYGU ANALİZİ İÇİN CNN</span> DERİN ÖĞRENME MODELİ.&rdquo;
+            </h3>
+            <div class="pcard-tags">
+              <span class="pcard-tag">Python</span>
+              <span class="pcard-tag">TensorFlow / Keras</span>
+              <span class="pcard-tag">CNN</span>
+              <span class="pcard-tag">Bilgisayarlı Görü</span>
+            </div>
+          </div>
+          <div class="pcard-right">
+            <div class="pcard-desc">
+              <p>Yüz ifadeleri ve görüntüler üzerinden duygu sınıflandırması yapabilen evrişimli sinir ağı (CNN) tabanlı derin öğrenme modeli geliştirdim.</p>
+              <p>Veri ön işleme, veri artırma, hiperparametre optimizasyonu, model eğitimi ve doğruluk/kayıp metrikleriyle kapsamlı değerlendirme süreçlerini yürüttüm.</p>
+            </div>
+            <div class="pcard-meta">
+              <div class="pcard-title">MİNİ DERİN ÖĞRENME PROJESİ</div>
+              <div class="pcard-role">Yapay Zeka &amp; Derin Öğrenme &middot; Python, TensorFlow/Keras</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 03 / 05 — Electric Lime -->
+        <article class="proof-card c-lime" style="--idx: 2;">
+          <div class="pcard-left">
+            <span class="pcard-index">03 / 05</span>
+            <h3 class="pcard-quote">
+              &ldquo;GERÇEK YEMEK PLATFORMU VERİSİNE DAYALI <span class="hl">NORMALİZE İLİŞKİSEL VERİTABANI</span> ŞEMASI.&rdquo;
+            </h3>
+            <div class="pcard-tags">
+              <span class="pcard-tag">MySQL</span>
+              <span class="pcard-tag">ER Diyagramı</span>
+              <span class="pcard-tag">Normalizasyon</span>
+              <span class="pcard-tag">Sorgu Optimizasyonu</span>
+            </div>
+          </div>
+          <div class="pcard-right">
+            <div class="pcard-desc">
+              <p>Gerçek ölçekli Food.com yemek ve tarif platformu veri setine dayalı, veri tekrarını önleyen normalize ilişkisel veritabanı mimarisi tasarladım.</p>
+              <p>Kapsamlı Varlık-İlişki (ER) diyagramları oluşturdum, indeksleme kurguladım ve yüksek hacimli karmaşık SQL sorgularının çalışma performansını optimize ettim.</p>
+            </div>
+            <div class="pcard-meta">
+              <div class="pcard-title">FOOD.COM VERİTABANI TASARIMI</div>
+              <div class="pcard-role">Veritabanı Mimarisi &amp; Optimizasyon &middot; MySQL</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 04 / 05 — Coral Red -->
+        <article class="proof-card c-coral" style="--idx: 3;">
+          <div class="pcard-left">
+            <span class="pcard-index">04 / 05</span>
+            <h3 class="pcard-quote">
+              &ldquo;PYTHON İLE <span class="hl">SAYISAL ALGORİTMALAR, VERİ ANALİZİ</span> VE GÖRSELLEŞTİRME.&rdquo;
+            </h3>
+            <div class="pcard-tags">
+              <span class="pcard-tag">Python</span>
+              <span class="pcard-tag">Jupyter Notebook</span>
+              <span class="pcard-tag">Veri Analizi</span>
+              <span class="pcard-tag">Görselleştirme</span>
+            </div>
+          </div>
+          <div class="pcard-right">
+            <div class="pcard-desc">
+              <p>Mühendislik problemlerinin çözümü için sayısal yöntem algoritmalarını Python ortamında sıfırdan kodlayarak karşılaştırmalı hata ve yakınsama analizleri gerçekleştirdim.</p>
+              <p>Jupyter Notebook üzerinde etkileşimli veri analizi akışları ve anlaşılır matematiksel görselleştirmeler hazırladım.</p>
+            </div>
+            <div class="pcard-meta">
+              <div class="pcard-title">SAYISAL YÖNTEMLER UYGULAMALARI</div>
+              <div class="pcard-role">Algoritmik Modelleme &amp; Veri Analizi &middot; Python, Jupyter Notebook</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 05 / 05 — Forest Green -->
+        <article class="proof-card c-forest" style="--idx: 4;">
+          <div class="pcard-left">
+            <span class="pcard-index">05 / 05</span>
+            <h3 class="pcard-quote">
+              &ldquo;SIFIRDAN, MÜŞTERİYE ÖZEL TASARLANAN <span class="hl">MODERN REACT VE MERN</span> WEB SİTELERİ.&rdquo;
+            </h3>
+            <div class="pcard-tags">
+              <span class="pcard-tag">React</span>
+              <span class="pcard-tag">MERN Stack</span>
+              <span class="pcard-tag">Vercel</span>
+              <span class="pcard-tag">Bionluk &bull; Fiverr &bull; Upwork</span>
+            </div>
+          </div>
+          <div class="pcard-right">
+            <div class="pcard-desc">
+              <p>2024 yılından bu yana ulusal ve uluslararası freelance platformlarda farklı sektörlerden müşterilerin ihtiyaçlarına özel web uygulamaları geliştiriyorum.</p>
+              <p>Tasarım uyarlamasından API kurgusuna ve Vercel üzerinde canlı yayına alma aşamasına kadar tüm süreci bağımsız olarak yönetiyorum.</p>
+            </div>
+            <div class="pcard-meta">
+              <div class="pcard-title">FREELANCE MÜŞTERİ PROJELERİ</div>
+              <div class="pcard-role">Freelance Web Developer &middot; 2024 – Devam Ediyor</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       8. TILTED RIBBON + DENEYİM, EĞİTİM & SERTİFİKALAR (#deneyim / #prpr)
+       ======================================================================== -->
+  <section class="pricing-section" id="deneyim">
+    <!-- -2deg Tilted Electric Lime Marquee Tape (exact match to step_76_shot_5_pricing_top.png) -->
+    <div class="ribbon-bridge" aria-hidden="true">
+      <div class="tilted-tape">
+        <div class="tape-track">
+          <div class="tape-group">
+            <span class="tape-bold">ŞEFFAF</span><span class="tape-star"></span>
+            <span class="tape-italic">temiz mimari</span><span class="tape-star"></span>
+            <span class="tape-bold">ANALİTİK</span><span class="tape-star"></span>
+            <span class="tape-italic">nesil yeni üretim</span><span class="tape-star"></span>
+            <span class="tape-bold">FULL-STACK</span><span class="tape-star"></span>
+            <span class="tape-italic">yapay zeka</span><span class="tape-star"></span>
+          </div>
+          <div class="tape-group">
+            <span class="tape-bold">ŞEFFAF</span><span class="tape-star"></span>
+            <span class="tape-italic">temiz mimari</span><span class="tape-star"></span>
+            <span class="tape-bold">ANALİTİK</span><span class="tape-star"></span>
+            <span class="tape-italic">nesil yeni üretim</span><span class="tape-star"></span>
+            <span class="tape-bold">FULL-STACK</span><span class="tape-star"></span>
+            <span class="tape-italic">yapay zeka</span><span class="tape-star"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="pricing-head reveal">
+        <h2 class="pricing-giant">DENEYİM</h2>
+        <p class="pricing-sub serif-italic">eğitim ve sertifikalar</p>
+
+        <div class="pricing-callout">
+          <span>UZAKTAN &amp; EKİP ÇALIŞMASINA HAZIR</span>
+          <svg width="56" height="26" viewBox="0 0 56 26" fill="none" aria-hidden="true">
+            <path d="M2,4 C22,2 38,8 50,22 M40,22 L51,23 L50,12" stroke="#A6FF80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <!-- Spinning Circular Sticker Badge -->
+        <svg class="spin-sticker" viewBox="0 0 160 160" aria-hidden="true">
+          <circle cx="80" cy="80" r="72" fill="#A6FF80" />
+          <circle cx="80" cy="80" r="64" fill="none" stroke="#03492F" stroke-width="1.5" stroke-dasharray="4 4" />
+          <defs>
+            <path id="stickerCircle" d="M80,80 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0" />
+          </defs>
+          <text fill="#03492F" font-family="Poppins, sans-serif" font-weight="900" font-size="11.2" letter-spacing="2.1">
+            <textPath href="#stickerCircle">AKTİF GELİŞTİRİCİ &bull; MSKÜ YAZILIM &bull;</textPath>
+          </text>
+          <text x="80" y="86" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="22" fill="#03492F">CV</text>
+        </svg>
+      </div>
+
+      <!-- 2x2 Rounded Cards Grid (exact 4 colors: Pink, Coral, Cream, Lime) -->
+      <div class="pkg-grid">
+        <!-- 1. Freelance Web Developer -->
+        <article class="pkg-card pkg-pink reveal">
+          <div>
+            <p class="pkg-eyebrow">BIONLUK &middot; FIVERR &middot; UPWORK</p>
+            <h3 class="pkg-title">FREELANCE WEB DEVELOPER</h3>
+            <p class="pkg-price">2024 – DEVAM</p>
+            <ul class="pkg-list">
+              <li>React ve MERN stack (MongoDB, Express, React, Node.js) ile sıfırdan web uygulamaları geliştirme</li>
+              <li>Müşteri ihtiyaçlarına özel modern, duyarlı (responsive) arayüz tasarımları ve uyarlamaları</li>
+              <li>REST API mimarisi, veritabanı bağlantıları ve Vercel üzerinde canlı yayına alma</li>
+              <li>Uzaktan bağımsız süreç yönetimi, zamanında teslimat ve doğrudan müşteri iletişimi</li>
+            </ul>
+          </div>
+          <a href="https://github.com/sukrutan1" target="_blank" rel="noopener" class="pkg-btn">GITHUB PROFİLİ &rarr;</a>
+        </article>
+
+        <!-- 2. TNC GROUP AI/ML Internship -->
+        <article class="pkg-card pkg-coral reveal">
+          <div>
+            <p class="pkg-eyebrow">TNC GROUP &middot; STAJ DENEYİMİ</p>
+            <h3 class="pkg-title">MAKİNE ÖĞRENMESİ VE YAPAY ZEKA STAJYERİ</h3>
+            <p class="pkg-price">TEMMUZ 2026</p>
+            <ul class="pkg-list">
+              <li>TNC GROUP bünyesinde makine öğrenmesi ve yapay zeka alanında 1 aylık uygulamalı mühendislik stajı</li>
+              <li>Model eğitimi için eğitim verisi üretimi, veri temizleme ve ön işleme adımlarının yürütülmesi</li>
+              <li>Python, derin öğrenme ve yapay zeka araçlarıyla gerçek dünya senaryoları üzerinde çalışma</li>
+              <li>Analitik problem çözme ve teknik ekip içi dokümantasyon/raporlama</li>
+            </ul>
+          </div>
+          <a href="https://www.linkedin.com/in/sukru-tan" target="_blank" rel="noopener" class="pkg-btn">LINKEDIN'DE İNCELE &rarr;</a>
+        </article>
+
+        <!-- 3. Education — MSKÜ Software Engineering -->
+        <article class="pkg-card pkg-cream reveal">
+          <div>
+            <p class="pkg-eyebrow">LİSANS EĞİTİMİ &middot; MUĞLA</p>
+            <h3 class="pkg-title">MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ</h3>
+            <p class="pkg-price">2023 – 2028</p>
+            <ul class="pkg-list">
+              <li><strong>Yazılım Mühendisliği Bölümü</strong> — Lisans Öğrencisi</li>
+              <li>İlişkisel veritabanı tasarımı (SQL), sayısal yöntemler, algoritmalar ve yazılım mimarisi temelleri</li>
+              <li>Derin öğrenme (CNN), veri analizi ve modern full-stack web teknolojileri üzerine uygulamalı projeler</li>
+              <li>Türkçe ve İngilizce teknik iletişim ve takım çalışması yetkinliği</li>
+            </ul>
+          </div>
+          <a href="Sukru%20Tan%20CV.pdf" target="_blank" rel="noopener" class="pkg-btn">CV PDF GÖRÜNTÜLE &rarr;</a>
+        </article>
+
+        <!-- 4. Certificates -->
+        <article class="pkg-card pkg-lime reveal">
+          <div>
+            <p class="pkg-eyebrow">UDEMY &amp; GEN ACADEMY</p>
+            <h3 class="pkg-title">SERTİFİKALAR &amp; YETKİNLİK PROGRAMLARI</h3>
+            <p class="pkg-price">3 SERTİFİKA</p>
+            <ul class="pkg-list">
+              <li><strong>The Complete Full-Stack Web Development Bootcamp</strong> — <em>Udemy</em></li>
+              <li><strong>Sıfırdan Komple Java Geliştirici Kursu (42 Saat)</strong> — <em>Udemy</em></li>
+              <li><strong>Software Technologies &amp; Artificial Intelligence, HR &amp; Talent Acquisition, Sales Marketing &amp; Brand Creation, Digital &amp; Influencer Marketing, Entrepreneurship</strong> — <em>GEN Academy</em></li>
+            </ul>
+          </div>
+          <a href="#iletisim" class="pkg-btn">İLETİŞİME GEÇ &rarr;</a>
+        </article>
+      </div>
+
+      <p class="pricing-footnote">
+        * Yazılım mühendisliği stajı, part-time / uzaktan geliştirici rolleri ve özel freelance web &amp; yapay zeka projeleri için iletişime açıktır.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       9. DETAYLAR / SSS & Ş.T.A.N. FRAMEWORK CARDS (#sss / #prfq)
+       ======================================================================== -->
+  <section class="faq-section" id="sss">
+    <!-- Electric Lime Top Banner + 16-Point Pink Starburst Sticker -->
+    <div class="faq-lime-banner">
+      <div class="container faq-banner-inner">
+        <h2 class="faq-giant-heading">DETAYLAR</h2>
+        <svg class="faq-starburst" viewBox="0 0 200 200" aria-label="6 Net Cevap">
+          <polygon fill="#FDADCA" points="
+            100,4 116,32 146,12 148,46 184,40 170,72 198,86 174,110
+            194,136 162,146 168,180 136,170 124,196 100,174 76,196 64,170
+            32,180 38,146 6,136 26,110 2,86 30,72 16,40 52,46 54,12 84,32" />
+          <text x="100" y="94" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="19" fill="#221409">6 NET</text>
+          <text x="100" y="118" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="19" fill="#221409">CEVAP</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Moody Editorial Parallax Studio Photo Band (matching final_step_138.png) -->
+    <div class="faq-photo-band">
+      <div class="parallax-bg" data-parallax="0.16" style="background-image: url('assets/parallax_studio.jpg');"></div>
+      <div class="parallax-scrim"></div>
+      <div class="container">
+        <div class="faq-photo-copy reveal">
+          <div class="know-bold">DAHA YAKINDAN TANIMAK İSTERSENİZ,</div>
+          <span class="know-italic serif-italic">işte detaylar</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6-Row Accordion + Ş.T.A.N. 4 Geometric Framework Cards -->
+    <div class="container faq-list">
+
+      <!-- Row 1 (Open by default so tilted editorial gouache card is immediately visible like step_136.png) -->
+      <div class="faq-row open">
+        <button class="faq-trigger" type="button" aria-expanded="true">
+          <span class="faq-num">1</span>
+          <span class="faq-q-wrap">
+            <span class="faq-q">HANGİ TEKNOLOJİ YIĞINLARIYLA UÇTAN UCA UYGULAMA GELİŞTİRİYORSUN?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </span>
+        </button>
+        <div class="faq-panel" style="max-height: 420px;">
+          <div class="faq-panel-inner">
+            <div class="faq-illo-card" aria-hidden="true">
+              <svg viewBox="0 0 360 190">
+                <rect width="360" height="190" rx="14" fill="#FFFAF7" />
+                <!-- Gouache Full-Stack Layers Illustration -->
+                <rect x="34" y="128" width="292" height="34" rx="17" fill="#03492F" />
+                <text x="180" y="150" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="900" font-size="13" fill="#A6FF80">MYSQL &bull; POSTGRESQL &bull; MONGODB</text>
+                <rect x="52" y="82" width="256" height="34" rx="17" fill="#EC5D4F" />
+                <text x="180" y="104" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="900" font-size="13" fill="#FFFAF7">NODE.JS &bull; EXPRESS &bull; PYTHON</text>
+                <rect x="74" y="36" width="212" height="34" rx="17" fill="#FDADCA" />
+                <text x="180" y="58" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="900" font-size="13" fill="#221409">REACT &bull; JAVASCRIPT</text>
+              </svg>
+            </div>
+            <div class="faq-answer">
+              <p>Frontend tarafında <strong>React</strong>, <strong>JavaScript</strong> ve temel seviyede <strong>React Native</strong>; backend tarafında <strong>Node.js</strong>, <strong>Express</strong>, <strong>Python</strong> ve <strong>Java</strong> kullanıyorum.</p>
+              <p>Veri katmanında <strong>MySQL</strong>, <strong>PostgreSQL</strong> ve <strong>MongoDB</strong> ile çalışıyor; Git, Linux ve <strong>Vercel</strong> iş akışlarıyla uygulamaları REST API mimarisiyle canlıya alıyorum.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="faq-row">
+        <button class="faq-trigger" type="button" aria-expanded="false">
+          <span class="faq-num">2</span>
+          <span class="faq-q-wrap">
+            <span class="faq-q">YAPAY ZEKA VE MAKİNE ÖĞRENMESİ ALANINDA HANGİ ÇALIŞMALARI YAPTIN?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </span>
+        </button>
+        <div class="faq-panel">
+          <div class="faq-panel-inner">
+            <div class="faq-illo-card" aria-hidden="true">
+              <svg viewBox="0 0 360 190">
+                <rect width="360" height="190" rx="14" fill="#FFFAF7" />
+                <!-- Neural Network Nodes Gouache Mini Card -->
+                <line x1="78" y1="55" x2="180" y2="45" stroke="#221409" stroke-width="2.5" />
+                <line x1="78" y1="55" x2="180" y2="95" stroke="#221409" stroke-width="2.5" />
+                <line x1="78" y1="135" x2="180" y2="95" stroke="#221409" stroke-width="2.5" />
+                <line x1="78" y1="135" x2="180" y2="145" stroke="#221409" stroke-width="2.5" />
+                <line x1="180" y1="45" x2="282" y2="95" stroke="#EC5D4F" stroke-width="3" />
+                <line x1="180" y1="95" x2="282" y2="95" stroke="#EC5D4F" stroke-width="3" />
+                <line x1="180" y1="145" x2="282" y2="95" stroke="#EC5D4F" stroke-width="3" />
+                <circle cx="78" cy="55" r="18" fill="#FDADCA" stroke="#221409" stroke-width="2.5" />
+                <circle cx="78" cy="135" r="18" fill="#FDADCA" stroke="#221409" stroke-width="2.5" />
+                <circle cx="180" cy="45" r="18" fill="#A6FF80" stroke="#221409" stroke-width="2.5" />
+                <circle cx="180" cy="95" r="18" fill="#A6FF80" stroke="#221409" stroke-width="2.5" />
+                <circle cx="180" cy="145" r="18" fill="#A6FF80" stroke="#221409" stroke-width="2.5" />
+                <circle cx="282" cy="95" r="24" fill="#EC5D4F" stroke="#221409" stroke-width="2.5" />
+                <text x="282" y="100" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="900" font-size="12" fill="#FFFAF7">CNN</text>
+              </svg>
+            </div>
+            <div class="faq-answer">
+              <p><strong>Python</strong> ve <strong>TensorFlow/Keras</strong> kullanarak görüntü tabanlı duygu analizi yapan bir derin öğrenme (CNN) modeli geliştirdim; veri ön işleme, eğitim verisi üretimi, model eğitimi ve değerlendirme süreçlerini uçtan uca yürüttüm.</p>
+              <p>Ayrıca <strong>TNC GROUP</strong> bünyesinde Makine Öğrenmesi ve Yapay Zeka Stajyeri olarak gerçek projelerde uygulamalı deneyim kazandım.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="faq-row">
+        <button class="faq-trigger" type="button" aria-expanded="false">
+          <span class="faq-num">3</span>
+          <span class="faq-q-wrap">
+            <span class="faq-q">BÜYÜK DİL MODELLERİNİ (CLAUDE, GPT) GELİŞTİRME SÜRECİNE NASIL DAHİL EDİYORSUN?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </span>
+        </button>
+        <div class="faq-panel">
+          <div class="faq-panel-inner">
+            <div class="faq-illo-card" aria-hidden="true">
+              <svg viewBox="0 0 360 190">
+                <rect width="360" height="190" rx="14" fill="#FFFAF7" />
+                <rect x="40" y="38" width="280" height="114" rx="18" fill="#221409" />
+                <circle cx="64" cy="60" r="5" fill="#EC5D4F" />
+                <circle cx="80" cy="60" r="5" fill="#FDADCA" />
+                <circle cx="96" cy="60" r="5" fill="#A6FF80" />
+                <text x="58" y="98" font-family="Poppins,sans-serif" font-weight="800" font-size="14" fill="#A6FF80">&gt; claude + gpt workflow</text>
+                <text x="58" y="124" font-family="Poppins,sans-serif" font-weight="600" font-size="13" fill="#FDADCA">clean architecture &#10003;</text>
+              </svg>
+            </div>
+            <div class="faq-answer">
+              <p>Claude ve GPT gibi büyük dil modellerini ezbere kod kopyalamak için değil; mimari alternatifleri hızlıca kıyaslamak, uç durumları (edge-case) test etmek, SQL sorgularını rafine etmek ve karmaşık hata ayıklama süreçlerini hızlandırmak için kullanıyorum.</p>
+              <p>Bu yaklaşım, kod kalitesinden ve okunabilirlikten ödün vermeden çok daha yüksek üretim hızına ulaşmamı sağlıyor.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 4 -->
+      <div class="faq-row">
+        <button class="faq-trigger" type="button" aria-expanded="false">
+          <span class="faq-num">4</span>
+          <span class="faq-q-wrap">
+            <span class="faq-q">VERİTABANI TASARIMI VE PERFORMANS OPTİMİZASYONUNA YAKLAŞIMIN NASIL?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </span>
+        </button>
+        <div class="faq-panel">
+          <div class="faq-panel-inner">
+            <div class="faq-illo-card" aria-hidden="true">
+              <svg viewBox="0 0 360 190">
+                <rect width="360" height="190" rx="14" fill="#FFFAF7" />
+                <!-- Lawn-bar / Schema chart homage to step_136.png -->
+                <path d="M24,154 L336,154" stroke="#03492F" stroke-width="14" stroke-linecap="round" />
+                <rect x="74" y="106" width="26" height="42" rx="4" fill="#FDADCA" />
+                <rect x="118" y="88" width="26" height="60" rx="4" fill="#A6FF80" />
+                <rect x="162" y="72" width="26" height="76" rx="4" fill="#EC5D4F" />
+                <rect x="206" y="54" width="26" height="94" rx="4" fill="#A6FF80" />
+                <rect x="250" y="36" width="26" height="112" rx="4" fill="#EC5D4F" />
+              </svg>
+            </div>
+            <div class="faq-answer">
+              <p>İyi bir uygulamanın sağlam bir veri modeliyle başladığına inanıyorum. <strong>Food.com MySQL</strong> projemde olduğu gibi önce Varlık-İlişki (ER) diyagramlarını çıkarıyor, tabloları normalizasyon kurallarına göre yapılandırıyor ve sorgu darboğazlarını analiz ederek optimize ediyorum.</p>
+              <p>Projenin doğasına göre hem ilişkisel (MySQL, PostgreSQL) hem de doküman tabanlı (MongoDB) veritabanlarını etkin şekilde kurgulayabiliyorum.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 5 -->
+      <div class="faq-row">
+        <button class="faq-trigger" type="button" aria-expanded="false">
+          <span class="faq-num">5</span>
+          <span class="faq-q-wrap">
+            <span class="faq-q">UZAKTAN EKİP ÇALIŞMASI, STAJ VEYA FREELANCE PROJELER İÇİN UYGUN MUSUN?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </span>
+        </button>
+        <div class="faq-panel">
+          <div class="faq-panel-inner">
+            <div class="faq-illo-card" aria-hidden="true">
+              <svg viewBox="0 0 360 190">
+                <rect width="360" height="190" rx="14" fill="#FFFAF7" />
+                <circle cx="116" cy="95" r="46" fill="#A6FF80" />
+                <circle cx="244" cy="95" r="46" fill="#FDADCA" />
+                <path d="M148,95 L212,95" stroke="#221409" stroke-width="4" stroke-dasharray="6 6" />
+                <text x="116" y="100" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="900" font-size="15" fill="#03492F">TR / EN</text>
+                <text x="244" y="100" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="900" font-size="14" fill="#221409">REMOTE</text>
+              </svg>
+            </div>
+            <div class="faq-answer">
+              <p>Evet! 2024'ten bu yana Bionluk, Fiverr ve Upwork üzerinden yürüttüğüm freelance projeler sayesinde uzaktan, bağımsız ve öz disiplinli çalışma kültürüne tamamen alışkınım.</p>
+              <p>Hem Türkçe hem İngilizce iletişim kurabiliyor; yazılım mühendisliği stajları, uzaktan mühendislik ekipleri ve yeni web/AI projeleri için hızlıca adapte olabiliyorum.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 6: Always Open — Ş.T.A.N. Framework (exact 1:1 counterpart to WHAT IS THE P.O.R.T. FRAMEWORK? in final_step_138.png) -->
+      <div class="faq-row faq-framework">
+        <div class="faq-trigger" style="cursor: default;">
+          <span class="faq-num">6</span>
+          <span class="faq-q-wrap">
+            <span class="faq-q">Ş.T.A.N. ÇALIŞMA PRENSİPLERİM NELERDİR?</span>
+          </span>
+          <p class="stan-intro">
+            Ş.T.A.N. yaklaşımı, geliştirdiğim her yazılımda ve veri modelinde bağlı kaldığım dört temel mühendislik ilkesini temsil eder.
+          </p>
+        </div>
+
+        <div class="stan-cards">
+          <!-- Ş: Coral Capsule Pill (#EC5D4F) -->
+          <div class="stan-card reveal">
+            <div class="stan-shape">
+              <svg viewBox="0 0 325 208" preserveAspectRatio="none" aria-hidden="true">
+                <rect width="325" height="208" rx="104" fill="#EC5D4F" />
+              </svg>
+              <span class="stan-letter">Ş</span>
+            </div>
+            <h4>ŞEFFAF İLETİŞİM</h4>
+            <p>Türkçe ve İngilizce açık, düzenli iletişimle uzaktan ekip ve müşteri süreçlerini uçtan uca şeffaf yürütürüm.</p>
+          </div>
+
+          <!-- T: Ivory Pointed Almond / Eye (#FFFAF7) -->
+          <div class="stan-card reveal">
+            <div class="stan-shape">
+              <svg viewBox="0 0 325 208" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 104C70 -34.6667 255 -34.6667 325 104C255 242.667 70 242.667 0 104Z" fill="#FFFAF7" />
+              </svg>
+              <span class="stan-letter">T</span>
+            </div>
+            <h4>TEMİZ MİMARİ</h4>
+            <p>Normalize veritabanı şemalarından modüler React bileşenlerine ve REST API katmanına kadar sürdürülebilir kod yazarım.</p>
+          </div>
+
+          <!-- A: Forest Green Scalloped Postage Stamp (#03492F) -->
+          <div class="stan-card reveal">
+            <div class="stan-shape">
+              <svg viewBox="0 0 325 208" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="#03492F" d="
+                  M20,16
+                  A18,18 0 0,1 56,16 A18,18 0 0,1 92,16 A18,18 0 0,1 128,16 A18,18 0 0,1 164,16 A18,18 0 0,1 200,16 A18,18 0 0,1 236,16 A18,18 0 0,1 272,16 A18,18 0 0,1 308,16
+                  A18,18 0 0,1 308,54 A18,18 0 0,1 308,92 A18,18 0 0,1 308,130 A18,18 0 0,1 308,168 A16,16 0 0,1 308,192
+                  A18,18 0 0,1 272,192 A18,18 0 0,1 236,192 A18,18 0 0,1 200,192 A18,18 0 0,1 164,192 A18,18 0 0,1 128,192 A18,18 0 0,1 92,192 A18,18 0 0,1 56,192 A18,18 0 0,1 20,192
+                  A16,16 0 0,1 20,168 A18,18 0 0,1 20,130 A18,18 0 0,1 20,92 A18,18 0 0,1 20,54 A18,18 0 0,1 20,16 Z" />
+              </svg>
+              <span class="stan-letter lime-ink">A</span>
+            </div>
+            <h4>ANALİTİK ÇÖZÜM</h4>
+            <p>Sayısal yöntemler, veri ön işleme ve algoritmik düşünceyle karmaşık mühendislik problemlerinin köküne inerim.</p>
+          </div>
+
+          <!-- N: Bubblegum Pink Notched Ticket Stub (#FDADCA) -->
+          <div class="stan-card reveal">
+            <div class="stan-shape">
+              <svg viewBox="0 0 325 208" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="#FDADCA" d="
+                  M28,0 H297 A28,28 0 0,1 325,28 V68
+                  A36,36 0 0,0 325,140 V180 A28,28 0 0,1 297,208
+                  H28 A28,28 0 0,1 0,180 V140
+                  A36,36 0 0,0 0,68 V28 A28,28 0 0,1 28,0 Z" />
+              </svg>
+              <span class="stan-letter">N</span>
+            </div>
+            <h4>NESİL YENİ ÜRETİM</h4>
+            <p>Derin öğrenme modelleri ile Claude ve GPT gibi yapay zeka araçlarını birleştirerek yüksek hız ve kalitede sonuç üretirim.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       10. DARK ESPRESSO FOOTER — SELAM VER & ŞÜKRÜ TAN WORDMARK (#iletisim)
+       ======================================================================== -->
+  <footer class="pr-footer" id="iletisim">
+    <div class="container">
+      <!-- Scattered Angled Oversized Pink Letters + Circular Mascot Medallion (matching SAY HELLO in step_81.png) -->
+      <div class="hello-stage">
+        <div class="hello-row">
+          <span class="hello-char" style="--rot: -9deg; --ty: 8px;">S</span>
+          <span class="hello-char" style="--rot: 6deg; --ty: -12px;">E</span>
+          <span class="hello-char" style="--rot: -5deg; --ty: 10px;">L</span>
+          <div class="hello-medallion">
+            <img src="assets/mascot_medallion.jpg" alt="Şükrü Tan Portfolyo Maskot İllüstrasyonu" />
+          </div>
+          <span class="hello-char" style="--rot: 8deg; --ty: -8px;">A</span>
+          <span class="hello-char" style="--rot: -7deg; --ty: 12px;">M</span>
+        </div>
+        <div class="hello-row">
+          <span class="hello-char" style="--rot: 6deg; --ty: -6px;">V</span>
+          <span class="hello-char" style="--rot: -8deg; --ty: 10px;">E</span>
+          <span class="hello-char" style="--rot: 9deg; --ty: -10px;">R</span>
+          <span class="hello-char" style="--rot: -5deg; --ty: 4px;">!</span>
+        </div>
+      </div>
+
+      <div class="footer-hairline"></div>
+
+      <!-- Mid CTA Pill + Direct Contact Strip -->
+      <div class="footer-cta-zone">
+        <a href="mailto:sukrutan1@gmail.com" class="footer-giant-cta">BANA ULAŞIN</a>
+
+        <div class="contact-chips">
+          <button type="button" class="contact-chip" id="copyEmailBtn" data-email="sukrutan1@gmail.com">
+            <span>&#9993; sukrutan1@gmail.com</span>
+          </button>
+          <a href="tel:+905078845197" class="contact-chip">&#9742; +90 507 884 51 97</a>
+          <a href="https://www.linkedin.com/in/sukru-tan" target="_blank" rel="noopener" class="contact-chip">LinkedIn / sukru-tan &#8599;</a>
+          <a href="https://github.com/sukrutan1" target="_blank" rel="noopener" class="contact-chip">GitHub / sukrutan1 &#8599;</a>
+          <a href="Sukru%20Tan%20CV.pdf" target="_blank" rel="noopener" class="contact-chip">Sukru Tan CV.pdf &darr;</a>
+        </div>
+
+        <p class="footer-tagline serif-italic">
+          Veriden arayüze, fikirden çalışan yazılıma.
+        </p>
+      </div>
+
+      <!-- Massive Full-Width Pink Wordmark + Floating Envelope Carrier Mascot (matching P.O.R.T. in step_81.png) -->
+      <div class="footer-wordmark-stage">
+        <svg class="floating-carrier" viewBox="0 0 240 200" aria-hidden="true">
+          <g filter="url(#gouache-edge)">
+            <!-- Wings Open -->
+            <path d="M98,92 C58,44 26,34 10,40 C20,66 48,88 86,104 Z" fill="#587E93" />
+            <path d="M84,104 C48,96 24,100 14,112 C34,122 62,120 92,114 Z" fill="#7DA0B2" />
+            <!-- Body -->
+            <ellipse cx="122" cy="108" rx="44" ry="26" transform="rotate(-12 122 108)" fill="#9BB9C9" />
+            <circle cx="158" cy="78" r="20" fill="#587E93" />
+            <polygon points="176,75 190,80 176,85" fill="#141414" />
+            <circle cx="163" cy="76" r="8" fill="#FF3D3F" />
+            <circle cx="165" cy="76" r="2.6" fill="#141414" />
+            <!-- Tiny Black Tie -->
+            <polygon points="158,96 164,96 167,116 161,123 155,116" fill="#141414" />
+            <!-- Coral Envelope Carried in Feet -->
+            <g transform="translate(102, 132) rotate(14)">
+              <rect width="72" height="46" rx="6" fill="#FF6B5B" stroke="#221409" stroke-width="2.5" />
+              <polyline points="3,4 36,28 69,4" fill="none" stroke="#221409" stroke-width="2.5" />
+            </g>
+          </g>
+        </svg>
+
+        <svg class="footer-wordmark-svg" viewBox="0 0 1360 235" role="img" aria-label="ŞÜKRÜ TAN">
+          <text x="680" y="196" text-anchor="middle" textLength="1350" lengthAdjust="spacingAndGlyphs"
+                font-family="Poppins, sans-serif" font-weight="900" font-size="214" fill="#FDADCA">
+            ŞÜKRÜ TAN
+          </text>
+        </svg>
+
+        <p class="footer-pillars">
+          FULL-STACK &middot; VERİTABANI &middot; YAPAY ZEKA &middot; MAKİNE ÖĞRENMESİ
+        </p>
+      </div>
+
+      <div class="footer-hairline" style="margin: 38px 0 26px;"></div>
+
+      <div class="footer-bottom">
+        <div class="footer-credit">MUĞLA, TÜRKİYE &middot; REMOTE AÇIK</div>
+        <nav class="footer-nav" aria-label="Alt Menü">
+          <a href="#hakkimda">Hakkımda</a>
+          <a href="#yetenekler">Yetenekler</a>
+          <a href="#projeler">Projeler</a>
+          <a href="#deneyim">Deneyim</a>
+          <a href="#sss">Detaylar</a>
+          <a href="Sukru%20Tan%20CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+          <a href="#iletisim">İletişim</a>
+        </nav>
+        <div>&copy; 2026 Şükrü Tan.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
