@@ -71,184 +71,451 @@
   </nav>
 
   <!-- ========================================================================
-       2. HERO & THEATRICAL CURTAIN STAGE (#prcur)
+       2. THEATRICAL OPENING CURTAIN IGNITION & HERO STAGE (#prcur)
+          Exact portresearch.co SB1-SB7 Storyboard:
+          - Full closed pleated coral curtains, blush valance (Ş.T.A.N.), wood stage floor
+          - Two plump tie-wearing pigeons holding flickering lit matches over pink fuse
+          - Scroll / click ignites fuse & curtain seam with starburst sparks + flames,
+            chars & drops burnt matches, spreads wings, parts curtains, raises giant
+            spiky pink-coral sun, and reveals Flying Carry + Hero headline!
        ======================================================================== -->
-  <section class="hero-stage" id="top">
-    <!-- Theatrical Coral Curtains, Scalloped Valance, Spinning 22-Point Pink Sun & Paper Airplane -->
-    <div class="stage-theatre" aria-hidden="true">
-      <!-- Spinning 22-point sun behind curtains -->
-      <svg class="stage-sun" viewBox="0 0 220 220">
-        <g filter="url(#gouache-edge)">
-          <!-- 20 Coral Rays -->
-          <polygon fill="#EC5D4F" points="
-            110,4 121,36 143,10 143,44 172,24 162,57 195,47 176,75 210,77 183,98
-            215,110 183,122 210,143 176,145 195,173 162,163 172,196 143,176 143,210 121,184
-            110,216 99,184 77,210 77,176 48,196 58,163 25,173 44,145 10,143 37,122
-            5,110 37,98 10,77 44,75 25,47 58,57 48,24 77,44 77,10 99,36" />
-          <circle cx="110" cy="110" r="72" fill="#F9A6BB" />
-          <!-- Inner delicate geometric dashed lines matching step_22.png -->
-          <line x1="38" y1="110" x2="182" y2="110" stroke="#FFE1D9" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7" />
-          <line x1="110" y1="38" x2="110" y2="182" stroke="#FFE1D9" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7" />
-          <line x1="59" y1="59" x2="161" y2="161" stroke="#FFE1D9" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7" />
-          <line x1="161" y1="59" x2="59" y2="161" stroke="#FFE1D9" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7" />
-        </g>
-      </svg>
+  <section class="hero-runway" id="top">
+    <div class="hero-sticky-stage" id="heroStickyStage">
 
-      <!-- Curtains & Scalloped Valance SVG -->
-      <svg viewBox="0 0 740 410" width="100%" height="100%" preserveAspectRatio="xMinYMin meet">
-        <g filter="url(#gouache-edge)">
-          <!-- Left Coral Stage Curtain -->
-          <g class="curtain-left">
-            <path d="M0,40 L118,40 C106,138 92,226 84,296 C80,324 54,342 26,336 C12,333 4,338 0,335 Z" fill="#FF6B5B" />
-            <path d="M18,52 C14,150 10,235 6,326" stroke="#D94136" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.55" />
-            <path d="M54,52 C46,148 38,236 30,326" stroke="#D94136" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.6" />
-            <path d="M86,52 C78,150 68,232 58,322" stroke="#FFA094" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.55" />
-            <!-- Left Cream Inner Swag -->
-            <path d="M0,58 L118,58 C98,118 58,166 0,192 Z" fill="#F9C7BE" />
-            <path d="M8,96 C46,88 76,74 98,58" stroke="#E59A8E" stroke-width="4" fill="none" opacity="0.6" />
-            <path d="M4,144 C48,128 78,104 104,72" stroke="#E59A8E" stroke-width="4" fill="none" opacity="0.6" />
-          </g>
+      <!-- LAYER 1 (UNDERNEATH CURTAINS): REVEALED DARK ESPRESSO HERO STAGE -->
+      <div class="hero-revealed" id="heroRevealed">
+        <!-- Sweeping Animated Dotted Routes -->
+        <svg class="hero-routes" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+          <path class="route-dots r-cream" d="M-40,545 C360,515 790,605 1480,620" />
+          <path class="route-dots r-lime"  d="M-40,770 C420,815 920,735 1480,750" />
+          <path class="route-dots r-pink"  d="M-40,865 C460,835 960,885 1480,865" />
+        </svg>
 
-          <!-- Right Main Coral Draped Curtain -->
-          <g class="curtain-right">
-            <path d="M270,40 L570,40 C584,126 626,184 686,204 L686,338 C660,332 638,342 612,336 C586,330 560,342 530,335 C498,328 470,342 440,334 C410,328 382,342 354,335 C332,330 306,322 302,292 C294,218 282,130 270,40 Z" fill="#FF6B5B" />
-            <!-- Painterly Curtain Folds -->
-            <path d="M326,56 C336,150 356,244 378,328" stroke="#D94136" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.58" />
-            <path d="M346,60 C360,152 380,240 404,326" stroke="#FFA396" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.55" />
-            <path d="M428,56 C444,148 470,240 500,328" stroke="#D94136" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.62" />
-            <path d="M504,54 C526,144 560,236 598,330" stroke="#D94136" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.65" />
-            <path d="M548,66 C576,150 618,236 662,326" stroke="#FFA396" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.5" />
-            <!-- Right Cream Inner Corner Fold -->
-            <path d="M256,56 L326,56 L326,178 C294,152 270,114 256,56 Z" fill="#F9C7BE" />
-            <path d="M268,86 C286,108 304,124 324,136" stroke="#E59A8E" stroke-width="4" fill="none" opacity="0.6" />
-          </g>
+        <div class="hero-post-grid">
+          <!-- Left Column: Top-Left Coral CTA + Flying Carry Pigeon with Messenger Bag & Report (matching final_step_194.png) -->
+          <div class="hero-carry-col">
+            <a href="#iletisim" class="btn-pill btn-coral hero-book-pill">İLETİŞİME GEÇ &rarr;</a>
 
-          <!-- Top Scalloped Blush Valance -->
-          <g class="curtain-valance">
-            <path d="M0,0 L578,0 L578,76 C552,102 510,102 482,74 C454,102 408,102 378,74 C346,102 302,102 272,74 C242,102 196,102 166,74 C134,102 86,102 54,74 C34,94 14,96 0,86 Z" fill="#FAD0C8" />
-            <path d="M0,74 C18,86 36,82 54,66 C86,94 134,94 166,66 C196,94 242,94 272,66 C302,94 346,94 378,66 C408,94 454,94 482,66 C510,94 552,94 578,68" stroke="#E7A59B" stroke-width="3.5" fill="none" />
-          </g>
+            <div class="carry-flying-wrap" id="carryFlyingWrap">
+              <svg class="carry-flying-svg" viewBox="0 0 540 460" role="img" aria-label="Pembe postacı çantası ve teknik rapor taşıyan uçan kravatlı güvercin">
+                <g filter="url(#gouache-edge)">
+                  <!-- Far/Back Raised Wing -->
+                  <g class="carry-wing-back">
+                    <path d="M210,198 C176,108 104,48 22,36 C32,82 62,126 106,162 C136,186 174,204 210,198 Z" fill="#54788C" />
+                    <path d="M196,196 C164,126 112,82 54,68 C68,106 98,142 142,172 Z" fill="#8AA9BA" />
+                  </g>
 
-          <!-- Cream Paper Airplane Gliding Past Curtain -->
-          <g transform="translate(216, 86) rotate(-14)">
-            <polygon points="0,24 56,0 32,38 22,26" fill="#FFFAF7" stroke="#221409" stroke-width="1.6" stroke-linejoin="round" />
-            <polygon points="22,26 56,0 27,36" fill="#E6D5C8" />
-          </g>
-        </g>
+                  <!-- Tail Feathers -->
+                  <path d="M138,244 C78,228 32,232 6,248 C22,272 58,284 108,282 L148,268 Z" fill="#54788C" />
+                  <path d="M46,242 L34,270" stroke="#181818" stroke-width="8" stroke-linecap="round" opacity="0.7" />
 
-        <!-- Playful Squiggles & Twinkling Stars (matching step_4.png) -->
-        <path d="M28,266 Q33,256 38,266 T48,266 T58,266 T68,266" stroke="#A6FF80" stroke-width="2.6" fill="none" stroke-linecap="round" />
-        <path d="M44,394 Q48,386 52,394 T60,394 T68,394" stroke="#A6FF80" stroke-width="2.2" fill="none" stroke-linecap="round" />
-        <path d="M226,376 Q231,365 236,376 T246,376 T256,376 T266,376" stroke="#EC5D4F" stroke-width="2.6" fill="none" stroke-linecap="round" />
+                  <!-- Main Soaring Pigeon Body -->
+                  <path d="M126,252 C142,196 206,176 266,188 C312,198 342,170 356,156 C374,140 398,148 398,172 C398,196 382,226 364,254 C334,300 264,318 198,304 C156,295 130,276 126,252 Z" fill="#A9C0CE" />
 
-        <path class="twinkle-star" d="M134,368 C135,374 137,376 143,377 C137,378 135,380 134,386 C133,380 131,378 125,377 C131,376 133,374 134,368Z" fill="#FFE1D9" />
-        <path class="twinkle-star d2" d="M304,284 C305,290 307,292 313,293 C307,294 305,296 304,302 C303,296 301,294 295,293 C301,292 303,290 304,284Z" fill="#FDADCA" />
-        <path class="twinkle-star d3" d="M168,54 C169,58 170,60 175,61 C170,62 169,63 168,68 C167,63 166,62 161,61 C166,60 167,58 168,54Z" fill="#A6FF80" />
-      </svg>
-    </div>
+                  <!-- Darker Slate Head & Neck -->
+                  <path d="M312,208 C322,168 344,142 372,142 C396,142 410,160 406,184 C402,208 380,226 352,234 Z" fill="#5B7D91" />
+                  <!-- Black Beak Holding Report -->
+                  <polygon points="404,164 426,172 403,182" fill="#141414" />
 
-    <!-- Three Sweeping Animated Dotted Routes Across Espresso Stage -->
-    <svg class="hero-routes" viewBox="0 0 1440 940" preserveAspectRatio="none" aria-hidden="true">
-      <path class="route-dots r-cream" d="M-40,560 C340,535 760,620 1480,635" />
-      <path class="route-dots r-lime"  d="M-40,785 C420,830 920,750 1480,765" />
-      <path class="route-dots r-pink"  d="M-40,895 C460,865 960,915 1480,895" />
-    </svg>
+                  <!-- Coral Red Eye Patch + Blinking Eyelid -->
+                  <circle cx="378" cy="166" r="14" fill="#EC5D4F" />
+                  <circle cx="381" cy="166" r="4.5" fill="#141414" />
+                  <circle cx="383" cy="164" r="1.6" fill="#FFFAF7" />
+                  <circle class="pigeon-eyelid" cx="378" cy="166" r="14.5" fill="#5B7D91" />
 
-    <!-- Main Hero Stage Grid -->
-    <div class="hero-inner">
-      <div class="hero-copy-col">
-        <div class="hero-eyebrow">
-          <span class="dot" aria-hidden="true"></span>
-          <span>ŞÜKRÜ TAN &middot; YAZILIM MÜHENDİSLİĞİ ÖĞRENCİSİ</span>
-        </div>
+                  <!-- Fluttering Black Necktie -->
+                  <polygon points="354,224 364,220 358,234 352,274 338,284 334,268 348,232" fill="#141414" />
 
-        <h1 class="hero-title">
-          FİKİRLERİ GERÇEK HAYATTA ÇALIŞAN <span class="accent-coral">FULL-STACK</span> VE YAPAY ZEKA UYGULAMALARINA
-          <span class="serif-italic">dönüştürüyorum</span>
-        </h1>
+                  <!-- Coral Red Tucked Feet -->
+                  <path d="M214,302 L192,334 M192,334 L178,338 M192,334 L196,346" stroke="#EC5D4F" stroke-width="5" stroke-linecap="round" />
+                  <path d="M242,304 L222,338 M222,338 L208,342 M222,338 L226,350" stroke="#EC5D4F" stroke-width="5" stroke-linecap="round" />
 
-        <p class="hero-sub">
-          Muğla Sıtkı Koçman Üniversitesi Yazılım Mühendisliği öğrencisiyim. Python, SQL, JavaScript ve React ile gerçek hayatta kullanılan uygulamalar geliştirip yayına alıyor; Claude ve GPT destekli iş akışlarıyla karmaşık problemleri hızla çözüyorum.
-        </p>
+                  <!-- Pink/Coral Shoulder Messenger Bag (matching final_step_194.png) -->
+                  <g transform="translate(132, 286) rotate(14)">
+                    <!-- Strap up toward body/neck -->
+                    <path d="M16,44 L54,-10 M114,42 L152,-34" stroke="#FF7E79" stroke-width="6.5" stroke-linecap="round" />
+                    <!-- Bag Body -->
+                    <rect x="8" y="40" width="112" height="74" rx="10" fill="#FF857D" stroke="#221409" stroke-width="2.5" />
+                    <polygon points="116,44 134,54 126,112 112,112" fill="#1A1726" />
+                    <path d="M10,44 L118,44 L108,76 L18,74 Z" fill="#FFA099" stroke="#221409" stroke-width="2" />
+                  </g>
 
-        <div class="hero-actions">
-          <a href="#iletisim" class="btn-pill btn-coral">İLETİŞİME GEÇ &rarr;</a>
-          <a href="Sukru%20Tan%20CV.pdf" target="_blank" rel="noopener" class="btn-pill btn-ghost-cream">CV PDF &darr;</a>
-          <a href="https://github.com/sukrutan1" target="_blank" rel="noopener" class="btn-pill btn-ghost-cream">GITHUB &#8599;</a>
-          <a href="https://www.linkedin.com/in/sukru-tan" target="_blank" rel="noopener" class="btn-pill btn-ghost-cream">LINKEDIN &#8599;</a>
+                  <!-- White Research/Code Report Held in Beak (matching final_step_194.png) -->
+                  <g transform="translate(384, 178) rotate(-8)">
+                    <path d="M0,10 L86,0 L102,116 L10,128 Z" fill="#FFFAF7" stroke="#221409" stroke-width="2.5" />
+                    <!-- Mini Red Trend Chart -->
+                    <polyline points="16,22 20,66 78,58" fill="none" stroke="#221409" stroke-width="2.4" stroke-linecap="round" />
+                    <polyline points="24,58 38,36 48,48 64,24 72,32 78,18" fill="none" stroke="#EC5D4F" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+                    <polyline points="71,18 79,17 79,25" fill="none" stroke="#EC5D4F" stroke-width="3" stroke-linecap="round" />
+                    <!-- Report Lines -->
+                    <line x1="20" y1="78" x2="82" y2="70" stroke="#221409" stroke-width="2.4" stroke-linecap="round" />
+                    <line x1="22" y1="90" x2="84" y2="82" stroke="#221409" stroke-width="2.4" stroke-linecap="round" />
+                    <line x1="24" y1="102" x2="86" y2="94" stroke="#221409" stroke-width="2.4" stroke-linecap="round" />
+                    <line x1="26" y1="114" x2="72" y2="108" stroke="#221409" stroke-width="2.4" stroke-linecap="round" />
+                  </g>
+
+                  <!-- Near/Foreground Sweeping Wing -->
+                  <g class="carry-wing-front">
+                    <path d="M238,236 C182,158 106,96 10,82 C16,136 56,188 112,226 C154,254 198,266 238,236 Z" fill="#67899C" />
+                    <path d="M236,238 C194,178 136,136 68,122 C84,162 122,202 174,230 C198,242 220,246 236,238 Z" fill="#B6CAD6" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right Column: Massive White/Ivory Editorial Headline + Inline Pink Italic Serif -->
+          <div class="hero-copy-col">
+            <div class="hero-eyebrow">
+              <span class="dot" aria-hidden="true"></span>
+              <span>ŞÜKRÜ TAN &middot; YAZILIM MÜHENDİSLİĞİ ÖĞRENCİSİ</span>
+            </div>
+
+            <h1 class="hero-title">
+              FİKİRLERİ GERÇEK HAYATTA ÇALIŞAN <span class="accent-coral">FULL-STACK</span> VE YAPAY ZEKA UYGULAMALARINA
+              <span class="serif-italic">dönüştürüyorum</span>
+            </h1>
+
+            <p class="hero-sub">
+              Muğla Sıtkı Koçman Üniversitesi Yazılım Mühendisliği öğrencisiyim. Python, SQL, JavaScript ve React ile gerçek hayatta kullanılan uygulamalar geliştirip yayına alıyor; Claude ve GPT destekli iş akışlarıyla karmaşık problemleri hızla çözüyorum.
+            </p>
+
+            <div class="hero-actions">
+              <a href="Sukru%20Tan%20CV.pdf" target="_blank" rel="noopener" class="btn-pill btn-ghost-cream">CV PDF &darr;</a>
+              <a href="https://github.com/sukrutan1" target="_blank" rel="noopener" class="btn-pill btn-ghost-cream">GITHUB &#8599;</a>
+              <a href="https://www.linkedin.com/in/sukru-tan" target="_blank" rel="noopener" class="btn-pill btn-ghost-cream">LINKEDIN &#8599;</a>
+            </div>
+          </div>
         </div>
       </div>
 
-      <!-- Foreground Mascot "Carry" Developer Desk Gouache Illustration -->
-      <div class="hero-mascot-stage">
-        <svg class="hero-desk-svg" viewBox="0 0 520 430" role="img" aria-label="Kravatlı geliştirici güvercin maskotu laptop ve kod raporu başında">
+      <!-- LAYER 2: GIANT RISING CRAYON-TEXTURED 24-RAY SPIKY SUN (rises behind parting curtains!) -->
+      <div class="opening-sun-wrap" id="openingSunWrap" aria-hidden="true">
+        <svg class="opening-sun-svg" viewBox="0 0 600 600">
           <g filter="url(#gouache-edge)">
-            <!-- Subtle Glow Behind Mascot -->
-            <ellipse cx="270" cy="250" rx="190" ry="135" fill="#FDADCA" opacity="0.08" />
-
-            <!-- Flying Code / Sparkle Badges -->
-            <g transform="translate(70, 96) rotate(-10)">
-              <rect width="84" height="34" rx="17" fill="#A6FF80" />
-              <text x="42" y="22" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="13" fill="#03492F">&lt;REACT /&gt;</text>
-            </g>
-            <g transform="translate(366, 78) rotate(9)">
-              <rect width="92" height="34" rx="17" fill="#FDADCA" />
-              <text x="46" y="22" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="13" fill="#221409">PYTHON &bull; AI</text>
-            </g>
-
-            <!-- Dapper Carrier Pigeon ("Carry") in Black Necktie -->
-            <!-- Tail & Left Wing -->
-            <path d="M130,286 L74,316 L112,324 L158,306 Z" fill="#3B5B6D" />
-            <!-- Body -->
-            <path d="M160,295 C154,228 192,166 236,162 C272,158 294,196 306,244 C316,284 294,322 240,324 C190,326 164,316 160,295 Z" fill="#8FB0C2" />
-            <!-- Wing Stripes -->
-            <path d="M166,262 C188,236 220,236 236,272 C214,296 178,296 166,262 Z" fill="#587E93" />
-            <path d="M182,248 L174,290" stroke="#181818" stroke-width="11" stroke-linecap="round" />
-            <path d="M206,246 L200,292" stroke="#181818" stroke-width="11" stroke-linecap="round" />
-            <!-- Head & Neck -->
-            <circle cx="244" cy="158" r="36" fill="#587E93" />
-            <!-- Beak -->
-            <polygon points="277,154 296,161 277,168" fill="#181818" />
-            <!-- Signature Coral Red Eye Patch & Blinking Eye -->
-            <circle cx="252" cy="154" r="15" fill="#EC5D4F" />
-            <circle cx="255" cy="154" r="5" fill="#181818" />
-            <circle cx="257" cy="152" r="1.8" fill="#FFFAF7" />
-            <!-- Signature Black Necktie -->
-            <polygon points="252,196 262,196 259,207 266,242 257,255 248,242 255,207" fill="#141414" />
-            <!-- Little Coral Legs -->
-            <line x1="226" y1="320" x2="226" y2="344" stroke="#EC5D4F" stroke-width="4.5" stroke-linecap="round" />
-            <line x1="248" y1="320" x2="248" y2="344" stroke="#EC5D4F" stroke-width="4.5" stroke-linecap="round" />
-
-            <!-- Laptop on Desk -->
-            <g transform="translate(282, 232)">
-              <rect x="14" y="0" width="136" height="92" rx="10" fill="#FFE1D9" stroke="#221409" stroke-width="4" />
-              <rect x="24" y="10" width="116" height="72" rx="6" fill="#221409" />
-              <!-- Code Bars on Screen -->
-              <rect x="36" y="22" width="52" height="6" rx="3" fill="#A6FF80" />
-              <rect x="36" y="36" width="84" height="6" rx="3" fill="#FDADCA" />
-              <rect x="48" y="50" width="66" height="6" rx="3" fill="#EC5D4F" />
-              <rect x="36" y="64" width="42" height="6" rx="3" fill="#FFE1D9" />
-              <!-- Laptop Base -->
-              <path d="M0,92 L162,92 L150,106 L12,106 Z" fill="#FDADCA" stroke="#221409" stroke-width="3.5" />
-            </g>
-
-            <!-- Rolled Blueprint Report with Red Ribbon -->
-            <g transform="translate(88, 316) rotate(-4)">
-              <rect x="0" y="0" width="142" height="28" rx="14" fill="#FFFAF7" stroke="#221409" stroke-width="3" />
-              <rect x="58" y="-2" width="18" height="32" rx="4" fill="#EC5D4F" />
-              <path d="M62,28 L52,48 L65,42 L74,50 L72,28" fill="#EC5D4F" />
-            </g>
-
-            <!-- Warm Wooden Desk Ledge -->
-            <rect x="46" y="338" width="430" height="22" rx="11" fill="#8C4A27" stroke="#221409" stroke-width="3.5" />
-            <rect x="74" y="360" width="374" height="34" rx="8" fill="#633218" stroke="#221409" stroke-width="3.5" />
+            <!-- 24 Hand-Painted Coral Spiky Rays -->
+            <polygon fill="#EC5D4F" stroke="#D13B2F" stroke-width="3" points="
+              300,10 326,88 374,20 376,102 440,48 420,128 498,92 456,166
+              542,152 482,212 572,222 500,264 588,298 502,326 574,378 486,384
+              540,450 456,434 492,512 416,474 428,556 366,500 356,584 314,512
+              300,590 274,512 226,580 224,498 160,552 180,472 102,508 144,434
+              58,448 118,388 28,378 100,336 12,302 98,274 26,222 114,216
+              60,150 144,166 108,88 184,126 172,44 234,100 244,16 286,88" />
+            <!-- Warm Bubblegum Pink Sun Core -->
+            <circle cx="300" cy="300" r="204" fill="#FBA4BE" />
+            <circle cx="300" cy="300" r="192" fill="none" stroke="#F489A8" stroke-width="10" stroke-dasharray="28 14" opacity="0.65" />
+            <!-- Inner Crayon Hatching & Dashed Star Lines -->
+            <line x1="112" y1="300" x2="488" y2="300" stroke="#FFE1D9" stroke-width="2.5" stroke-dasharray="8 10" opacity="0.65" />
+            <line x1="300" y1="112" x2="300" y2="488" stroke="#FFE1D9" stroke-width="2.5" stroke-dasharray="8 10" opacity="0.65" />
+            <line x1="168" y1="168" x2="432" y2="432" stroke="#FFE1D9" stroke-width="2.5" stroke-dasharray="8 10" opacity="0.65" />
+            <line x1="432" y1="168" x2="168" y2="432" stroke="#FFE1D9" stroke-width="2.5" stroke-dasharray="8 10" opacity="0.65" />
           </g>
         </svg>
       </div>
-    </div>
 
-    <div class="hero-bottom-bar">
-      <a href="#hakkimda" class="scroll-pill">KAYDIR &darr;</a>
+      <!-- LAYER 3: FULL CLOSED STAGE CURTAINS, SIDE SWAGS, WOOD FLOOR & TWO MATCH-HOLDING PIGEONS -->
+      <div class="opening-theatre-overlay" id="openingOverlay">
+
+        <!-- Left Full-Height Pleated Coral Curtain Half -->
+        <div class="curtain-half curtain-half-left" id="curtainLeft">
+          <svg viewBox="0 0 760 1000" preserveAspectRatio="none" width="100%" height="100%">
+            <defs>
+              <linearGradient id="pleatGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%"   stop-color="#E25244" />
+                <stop offset="12%"  stop-color="#F37667" />
+                <stop offset="24%"  stop-color="#CD3F33" />
+                <stop offset="38%"  stop-color="#F27263" />
+                <stop offset="52%"  stop-color="#C93B2F" />
+                <stop offset="67%"  stop-color="#F4796A" />
+                <stop offset="81%"  stop-color="#CA3D31" />
+                <stop offset="93%"  stop-color="#F16E5F" />
+                <stop offset="100%" stop-color="#C5382C" />
+              </linearGradient>
+            </defs>
+            <path d="M0,0 L760,0 L748,935 C718,956 676,928 640,946 C598,964 552,928 508,948 C462,966 414,930 368,948 C318,966 268,928 220,948 C170,966 118,930 68,948 C36,958 14,946 0,942 Z" fill="url(#pleatGradL)" />
+            <!-- Diagonal Crayon Fold Highlights -->
+            <path d="M110,0 L56,944 M260,0 L210,946 M418,0 L378,946 M570,0 L542,946 M696,0 L682,942" stroke="#FFA093" stroke-width="7" opacity="0.34" fill="none" />
+            <path d="M182,0 L132,946 M342,0 L298,948 M494,0 L462,948 M638,0 L618,944" stroke="#9F241B" stroke-width="9" opacity="0.32" fill="none" />
+          </svg>
+          <!-- Glowing/Burning Seam Edge when Matches Ignite Curtains -->
+          <div class="curtain-seam-fire seam-fire-left" id="seamFireLeft"></div>
+        </div>
+
+        <!-- Right Full-Height Pleated Coral Curtain Half -->
+        <div class="curtain-half curtain-half-right" id="curtainRight">
+          <svg viewBox="0 0 760 1000" preserveAspectRatio="none" width="100%" height="100%">
+            <defs>
+              <linearGradient id="pleatGradR" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%"   stop-color="#C5382C" />
+                <stop offset="7%"   stop-color="#F16E5F" />
+                <stop offset="19%"  stop-color="#CA3D31" />
+                <stop offset="33%"  stop-color="#F4796A" />
+                <stop offset="48%"  stop-color="#C93B2F" />
+                <stop offset="62%"  stop-color="#F27263" />
+                <stop offset="76%"  stop-color="#CD3F33" />
+                <stop offset="88%"  stop-color="#F37667" />
+                <stop offset="100%" stop-color="#E25244" />
+              </linearGradient>
+            </defs>
+            <path d="M0,0 L760,0 L760,942 C746,946 724,958 692,948 C642,930 590,966 540,948 C492,928 442,966 392,948 C346,930 298,966 252,948 C208,928 162,964 120,946 C84,928 42,956 12,935 Z" fill="url(#pleatGradR)" />
+            <path d="M64,0 L78,942 M190,0 L218,946 M342,0 L382,946 M500,0 L550,946 M650,0 L704,944" stroke="#FFA093" stroke-width="7" opacity="0.34" fill="none" />
+            <path d="M122,0 L142,944 M266,0 L298,948 M418,0 L462,948 M578,0 L628,946" stroke="#9F241B" stroke-width="9" opacity="0.32" fill="none" />
+          </svg>
+          <div class="curtain-seam-fire seam-fire-right" id="seamFireRight"></div>
+        </div>
+
+        <!-- Left & Right Draped Pale-Peach Side Swags (matching step_194_shot_1.png) -->
+        <svg class="side-swag side-swag-left" id="swagLeft" viewBox="0 0 260 620" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,0 L236,0 C252,188 166,412 0,586 Z" fill="#FCDAD0" />
+          <path d="M148,10 C154,178 96,338 0,462" stroke="#E7A596" stroke-width="10" fill="none" opacity="0.65" />
+          <path d="M84,10 C86,142 52,262 0,352" stroke="#E7A596" stroke-width="8" fill="none" opacity="0.55" />
+        </svg>
+
+        <svg class="side-swag side-swag-right" id="swagRight" viewBox="0 0 260 620" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M24,0 L260,0 L260,586 C94,412 8,188 24,0 Z" fill="#FCDAD0" />
+          <path d="M112,10 C106,178 164,338 260,462" stroke="#E7A596" stroke-width="10" fill="none" opacity="0.65" />
+          <path d="M176,10 C174,142 208,262 260,352" stroke="#E7A596" stroke-width="8" fill="none" opacity="0.55" />
+        </svg>
+
+        <!-- Dark Wood-Grain Theatre Stage Floorboards -->
+        <div class="stage-floor" id="stageFloor">
+          <svg class="floor-grain-svg" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="1440" height="180" fill="#2B170A" />
+            <line x1="0" y1="26"  x2="1440" y2="26"  stroke="#4B2B15" stroke-width="2" opacity="0.65" />
+            <line x1="0" y1="62"  x2="1440" y2="62"  stroke="#190C04" stroke-width="2.5" opacity="0.8" />
+            <line x1="0" y1="104" x2="1440" y2="104" stroke="#4E2E17" stroke-width="2" opacity="0.55" />
+            <line x1="0" y1="146" x2="1440" y2="146" stroke="#160A03" stroke-width="3" opacity="0.85" />
+            <path d="M80,44 L390,44 M620,82 L1040,82 M240,126 L760,126 M980,42 L1340,42" stroke="#6E4427" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+          </svg>
+        </div>
+
+        <!-- TWO PLUMP MATCH-HOLDING PIGEONS + FUSE CORD + IGNITION FIRE & STARBURST SPARKS -->
+        <div class="pigeons-stage-actor" id="pigeonsStageActor">
+
+          <!-- Pink Looped Fuse Cord Between the Two Pigeons (matching step_194_shot_1.png) -->
+          <svg class="fuse-cord-svg" id="fuseCordSvg" viewBox="0 0 500 180" fill="none" aria-hidden="true">
+            <path id="fusePathLeft" filter="url(#gouache-edge)"
+                  d="M148,54 C72,96 76,162 142,164 C190,165 216,152 250,152"
+                  stroke="#F15B64" stroke-width="7.5" stroke-linecap="round" />
+            <path id="fusePathRight" filter="url(#gouache-edge)"
+                  d="M352,54 C428,96 424,162 358,164 C310,165 284,152 250,152"
+                  stroke="#F15B64" stroke-width="7.5" stroke-linecap="round" />
+          </svg>
+
+          <!-- LEFT PLUMP PIGEON WITH LIT MATCHSTICK -->
+          <div class="match-pigeon match-pigeon-left" id="pigeonLeft">
+            <svg viewBox="0 0 460 360" role="img" aria-label="Ağzında yanan kibrit tutan sol kravatlı güvercin">
+              <g filter="url(#gouache-edge)">
+                <!-- A) Wide Spread Wings (shown when igniting/opening curtains, matching step_37_shot_7.png) -->
+                <g class="pg-wings-spread" id="pgWingsL">
+                  <!-- Outer Left Sweeping Wing -->
+                  <path d="M146,196 C84,126 30,78 -16,64 C-14,116 18,166 66,198 C92,216 122,222 146,196 Z" fill="#638294" />
+                  <path d="M148,198 C98,144 54,108 12,96 C24,136 58,172 104,196 Z" fill="#B5C8D4" />
+                  <!-- Tucked Fan Tail -->
+                  <path d="M126,246 L42,248 L66,274 L38,292 L134,284 Z" fill="#5D7B8D" />
+                  <path d="M74,274 L48,292 L96,288 Z" fill="#141414" />
+                  <!-- Inner Right Outstretched Wing -->
+                  <path d="M276,204 C338,174 398,168 452,176 C444,214 406,240 356,246 C322,250 292,236 276,204 Z" fill="#638294" />
+                  <path d="M274,206 C324,186 372,182 414,188 C398,214 362,230 318,232 Z" fill="#B5C8D4" />
+                </g>
+
+                <!-- B) Folded Tucked Wingtip (shown while waiting with lit match, matching step_194_shot_1.png) -->
+                <g class="pg-wings-folded" id="pgFoldedL">
+                  <path d="M116,214 C82,238 66,276 58,304 L24,316 L118,314 Z" fill="#648395" />
+                  <path d="M84,264 L108,278 M70,288 L104,304" stroke="#141414" stroke-width="11" stroke-linecap="round" />
+                  <polygon points="24,316 74,302 82,316" fill="#141414" />
+                </g>
+
+                <!-- Coral Red Pigeon Feet on Stage Floor -->
+                <path d="M168,318 L142,332 M168,318 L156,336 M168,318 L178,332" stroke="#EC5D4F" stroke-width="6.5" stroke-linecap="round" />
+                <path d="M248,318 L236,332 M248,318 L262,336 M248,318 L276,330" stroke="#EC5D4F" stroke-width="6.5" stroke-linecap="round" />
+
+                <!-- Plump Fluffy Spherical Blue-Grey Chest/Body -->
+                <ellipse cx="212" cy="236" rx="112" ry="92" fill="#BCCDD7" />
+                <!-- Soft Bottom Belly Shadow -->
+                <path d="M110,264 C136,322 288,322 314,264 C294,334 130,334 110,264 Z" fill="#9FB5C2" />
+                <!-- Fluffy Shoulder Puffs & Chest Feather Tuft Strokes -->
+                <path d="M138,166 C112,162 104,182 126,192 C98,196 102,218 128,218" fill="#BCCDD7" stroke="#8FA7B5" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M284,166 C308,162 316,182 296,192 C320,196 316,216 292,216" fill="#BCCDD7" stroke="#8FA7B5" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M158,248 C154,258 166,262 170,252" fill="none" stroke="#8FA7B5" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M254,274 C250,284 262,288 266,278" fill="none" stroke="#8FA7B5" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M180,206 C176,216 188,220 192,210" fill="none" stroke="#8FA7B5" stroke-width="2.6" stroke-linecap="round" />
+
+                <!-- Crisp Black Necktie -->
+                <polygon points="204,174 222,174 218,186 208,186" fill="#111111" />
+                <polygon points="209,186 217,186 227,232 213,252 199,232" fill="#111111" />
+
+                <!-- Articulated Head + Lit Matchstick Group (tilts down to ignite fuse & curtains!) -->
+                <g class="pg-head-group" id="pgHeadL" style="transform-origin: 212px 156px;">
+                  <!-- Slate Head Dome -->
+                  <ellipse cx="212" cy="146" rx="44" ry="34" fill="#637F91" />
+                  <ellipse cx="214" cy="148" rx="18" ry="22" fill="#9CB2C0" />
+                  <!-- Coral Red Eye Patches Left & Right -->
+                  <ellipse cx="176" cy="144" rx="10" ry="13" fill="#EC5D4F" />
+                  <circle cx="173" cy="144" r="3.5" fill="#111111" />
+                  <ellipse cx="248" cy="144" rx="10" ry="13" fill="#EC5D4F" />
+                  <circle cx="251" cy="144" r="3.5" fill="#111111" />
+
+                  <!-- Matchstick Held Horizontally in Beak -->
+                  <g class="pg-held-match" id="pgHeldMatchL">
+                    <rect x="180" y="156" width="218" height="7.5" rx="3.5" fill="#FF7B84" />
+                    <!-- Burnt Black Charred Tip (appears upon ignition!) -->
+                    <rect class="match-burnt-tip" id="burntTipL" x="386" y="154.5" width="15" height="10.5" rx="4" fill="#141414" opacity="0" />
+                    <!-- Live Flickering Teardrop Flame (while waiting & striking!) -->
+                    <g class="match-live-flame" id="liveFlameL" transform="translate(394, 160)">
+                      <path class="flame-outer" d="M0,6 C-18,6 -22,-18 -12,-38 C-6,-50 -2,-60 0,-68 C2,-60 6,-50 12,-38 C22,-18 18,6 0,6 Z" fill="#FF3B3F" />
+                      <path class="flame-inner" d="M0,4 C-7,4 -8,-12 -4,-26 C-2,-34 0,-40 0,-44 C0,-40 2,-34 4,-26 C8,-12 7,4 0,4 Z" fill="#FFFFFF" />
+                    </g>
+                  </g>
+
+                  <!-- Black Beak Gripping Over Matchstick -->
+                  <polygon points="212,146 223,160 201,160" fill="#111111" />
+                </g>
+
+                <!-- Dropped Burnt Matchstick on Wooden Floor (matching step_37_shot_7.png) -->
+                <g class="pg-dropped-match" id="droppedMatchL" opacity="0">
+                  <g transform="translate(340, 286) rotate(52)">
+                    <rect x="0" y="0" width="84" height="7.5" rx="3.5" fill="#FF7B84" />
+                    <rect x="73" y="-1" width="13" height="9.5" rx="3.5" fill="#141414" />
+                  </g>
+                  <!-- Cartoon Floor Impact Bounce Ticks -->
+                  <path d="M372,334 L360,324 M370,338 L356,336 M394,334 L406,324 M396,338 L410,336" stroke="#7E9EB2" stroke-width="2.6" stroke-linecap="round" />
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <!-- RIGHT PLUMP PIGEON WITH LIT MATCHSTICK (Mirrored Symmetrically like portresearch.co .pg.pr) -->
+          <div class="match-pigeon match-pigeon-right" id="pigeonRight">
+            <svg viewBox="0 0 460 360" role="img" aria-label="Ağzında yanan kibrit tutan sağ kravatlı güvercin">
+              <g transform="translate(460, 0) scale(-1, 1)" filter="url(#gouache-edge)">
+                <g class="pg-wings-spread" id="pgWingsR">
+                  <path d="M146,196 C84,126 30,78 -16,64 C-14,116 18,166 66,198 C92,216 122,222 146,196 Z" fill="#638294" />
+                  <path d="M148,198 C98,144 54,108 12,96 C24,136 58,172 104,196 Z" fill="#B5C8D4" />
+                  <path d="M126,246 L42,248 L66,274 L38,292 L134,284 Z" fill="#5D7B8D" />
+                  <path d="M74,274 L48,292 L96,288 Z" fill="#141414" />
+                  <path d="M276,204 C338,174 398,168 452,176 C444,214 406,240 356,246 C322,250 292,236 276,204 Z" fill="#638294" />
+                  <path d="M274,206 C324,186 372,182 414,188 C398,214 362,230 318,232 Z" fill="#B5C8D4" />
+                </g>
+
+                <g class="pg-wings-folded" id="pgFoldedR">
+                  <path d="M116,214 C82,238 66,276 58,304 L24,316 L118,314 Z" fill="#648395" />
+                  <path d="M84,264 L108,278 M70,288 L104,304" stroke="#141414" stroke-width="11" stroke-linecap="round" />
+                  <polygon points="24,316 74,302 82,316" fill="#141414" />
+                </g>
+
+                <path d="M168,318 L142,332 M168,318 L156,336 M168,318 L178,332" stroke="#EC5D4F" stroke-width="6.5" stroke-linecap="round" />
+                <path d="M248,318 L236,332 M248,318 L262,336 M248,318 L276,330" stroke="#EC5D4F" stroke-width="6.5" stroke-linecap="round" />
+
+                <ellipse cx="212" cy="236" rx="112" ry="92" fill="#BCCDD7" />
+                <path d="M110,264 C136,322 288,322 314,264 C294,334 130,334 110,264 Z" fill="#9FB5C2" />
+                <path d="M138,166 C112,162 104,182 126,192 C98,196 102,218 128,218" fill="#BCCDD7" stroke="#8FA7B5" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M284,166 C308,162 316,182 296,192 C320,196 316,216 292,216" fill="#BCCDD7" stroke="#8FA7B5" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M158,248 C154,258 166,262 170,252" fill="none" stroke="#8FA7B5" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M254,274 C250,284 262,288 266,278" fill="none" stroke="#8FA7B5" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M180,206 C176,216 188,220 192,210" fill="none" stroke="#8FA7B5" stroke-width="2.6" stroke-linecap="round" />
+
+                <polygon points="204,174 222,174 218,186 208,186" fill="#111111" />
+                <polygon points="209,186 217,186 227,232 213,252 199,232" fill="#111111" />
+
+                <g class="pg-head-group" id="pgHeadR" style="transform-origin: 212px 156px;">
+                  <ellipse cx="212" cy="146" rx="44" ry="34" fill="#637F91" />
+                  <ellipse cx="214" cy="148" rx="18" ry="22" fill="#9CB2C0" />
+                  <ellipse cx="176" cy="144" rx="10" ry="13" fill="#EC5D4F" />
+                  <circle cx="173" cy="144" r="3.5" fill="#111111" />
+                  <ellipse cx="248" cy="144" rx="10" ry="13" fill="#EC5D4F" />
+                  <circle cx="251" cy="144" r="3.5" fill="#111111" />
+
+                  <g class="pg-held-match" id="pgHeldMatchR">
+                    <rect x="180" y="156" width="218" height="7.5" rx="3.5" fill="#FF7B84" />
+                    <rect class="match-burnt-tip" id="burntTipR" x="386" y="154.5" width="15" height="10.5" rx="4" fill="#141414" opacity="0" />
+                    <g class="match-live-flame" id="liveFlameR" transform="translate(394, 160)">
+                      <path class="flame-outer" d="M0,6 C-18,6 -22,-18 -12,-38 C-6,-50 -2,-60 0,-68 C2,-60 6,-50 12,-38 C22,-18 18,6 0,6 Z" fill="#FF3B3F" />
+                      <path class="flame-inner" d="M0,4 C-7,4 -8,-12 -4,-26 C-2,-34 0,-40 0,-44 C0,-40 2,-34 4,-26 C8,-12 7,4 0,4 Z" fill="#FFFFFF" />
+                    </g>
+                  </g>
+
+                  <polygon points="212,146 223,160 201,160" fill="#111111" />
+                </g>
+
+                <g class="pg-dropped-match" id="droppedMatchR" opacity="0">
+                  <g transform="translate(340, 286) rotate(52)">
+                    <rect x="0" y="0" width="84" height="7.5" rx="3.5" fill="#FF7B84" />
+                    <rect x="73" y="-1" width="13" height="9.5" rx="3.5" fill="#141414" />
+                  </g>
+                  <path d="M372,334 L360,324 M370,338 L356,336 M394,334 L406,324 M396,338 L410,336" stroke="#7E9EB2" stroke-width="2.6" stroke-linecap="round" />
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <!-- IGNITION SPARKS, CURTAIN FLAMES & DUAL COMIC WHITE STARBURSTS (matching step_175_shot_2 & step_37_shot_7) -->
+          <div class="ignition-fx" id="ignitionFx" aria-hidden="true">
+            <!-- Curtain Ignition Flames licking up center curtain split -->
+            <svg class="curtain-flames-svg" id="curtainFlamesSvg" viewBox="0 0 320 420">
+              <g filter="url(#gouache-edge)">
+                <path d="M160,410 C92,410 74,320 112,240 C94,274 72,262 88,196 C112,232 132,166 160,72 C188,166 208,232 232,196 C248,262 226,274 208,240 C246,320 228,410 160,410 Z" fill="#FF3B3F" opacity="0.92" />
+                <path d="M160,410 C114,410 104,344 130,282 C142,250 150,204 160,148 C170,204 178,250 190,282 C216,344 206,410 160,410 Z" fill="#FF944D" opacity="0.95" />
+                <path d="M160,410 C134,410 128,364 146,318 C154,298 158,268 160,234 C162,268 166,298 174,318 C192,364 186,410 160,410 Z" fill="#FFF6E5" />
+                <!-- Rising Glowing Embers -->
+                <circle cx="118" cy="148" r="5" fill="#FFE17D" />
+                <circle cx="198" cy="126" r="6" fill="#FF6B5B" />
+                <circle cx="148" cy="64"  r="4.5" fill="#FFFFFF" />
+                <circle cx="182" cy="88"  r="4" fill="#FFE17D" />
+              </g>
+            </svg>
+
+            <!-- Left Spiky White Starburst -->
+            <svg class="spark-burst spark-burst-left" id="sparkLeft" viewBox="0 0 200 200">
+              <polygon fill="#FFFFFF" points="
+                100,4 114,68 156,18 130,78 194,58 140,98 196,124 134,118
+                172,178 118,134 116,196 96,136 52,190 80,128 10,146 68,108
+                6,76 72,88 32,26 88,72" />
+            </svg>
+
+            <!-- Right Spiky White Starburst -->
+            <svg class="spark-burst spark-burst-right" id="sparkRight" viewBox="0 0 200 200">
+              <polygon fill="#FFFFFF" points="
+                100,4 114,68 156,18 130,78 194,58 140,98 196,124 134,118
+                172,178 118,134 116,196 96,136 52,190 80,128 10,146 68,108
+                6,76 72,88 32,26 88,72" />
+            </svg>
+          </div>
+
+        </div>
+
+        <!-- Top Full-Width Scalloped Blush Theatre Valance with Centered Ş.T.A.N. Logo (matching step_194_shot_1.png) -->
+        <div class="opening-valance" id="openingValance">
+          <svg class="valance-svg" viewBox="0 0 1440 165" preserveAspectRatio="none" aria-hidden="true">
+            <g filter="url(#gouache-edge)">
+              <path d="M0,0 L1440,0 L1440,104
+                       C1395,152 1305,152 1260,96
+                       C1210,154 1110,154 1060,96
+                       C1005,156 895,156 840,96
+                       C780,158 660,158 600,96
+                       C545,156 435,156 380,96
+                       C330,154 230,154 180,96
+                       C135,152 45,152 0,104 Z" fill="#F8C4BA" />
+              <path d="M0,96
+                       C45,144 135,144 180,88
+                       C230,146 330,146 380,88
+                       C435,148 545,148 600,88
+                       C660,150 780,150 840,88
+                       C895,148 1005,148 1060,88
+                       C1110,146 1210,146 1260,88
+                       C1305,144 1395,144 1440,96" fill="none" stroke="#E29B8E" stroke-width="6" />
+            </g>
+          </svg>
+          <div class="valance-logo">Ş.T.A.N.</div>
+        </div>
+
+        <!-- Bottom-Left Lime "KAYDIR ↓" Trigger Pill (matching SCROLL ↓ in step_194_shot_1.png) -->
+        <button type="button" class="opening-scroll-btn" id="openingScrollBtn">
+          <span>KAYDIR</span>
+          <span class="opening-scroll-arrow" aria-hidden="true">&darr;</span>
+        </button>
+
+      </div>
     </div>
   </section>
 
